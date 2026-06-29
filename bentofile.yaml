@@ -1,0 +1,59 @@
+# BentoML Service Configuration
+# This file configures the BentoML serving optimization parameters
+
+service: "src.serving.bentoml_service:svc"
+description: "Drugstore Product Recommendation Service (BentoML optimized)"
+
+labels:
+  team: ml-platform
+  project: drugstore-recommendations
+
+# Runner configurations for GPU/CPU optimization
+runners:
+  drugstore_two_tower_user_tower:
+    # Adaptive batching: combines requests for efficient inference
+    batching:
+      enabled: true
+      max_batch_size: 64        # Max requests to batch together
+      max_latency_ms: 20        # Max wait time before processing partial batch
+    
+    # Resource allocation
+    resources:
+      cpu: 2
+      # gpu: 1                   # Uncomment for GPU serving
+      # gpu_type: "nvidia-t4"
+    
+    # Worker configuration
+    workers_per_resource: 1
+    
+    # Timeout
+    timeout: 30
+
+  drugstore_two_tower_item_tower:
+    batching:
+      enabled: true
+      max_batch_size: 128       # Product embeddings can batch more aggressively
+      max_latency_ms: 50        # Higher latency tolerance for batch operations
+    resources:
+      cpu: 2
+
+# API server configuration
+api_server:
+  workers: 4                    # Number of API server workers
+  timeout: 60
+  max_request_size: 10485760    # 10MB
+  
+  http:
+    host: "0.0.0.0"
+    port: 3000
+
+  # Traffic configuration
+  traffic:
+    max_concurrency: 256
+
+# Monitoring
+monitoring:
+  enabled: true
+  type: default
+  options:
+    namespace: "drugstore_recommendations"

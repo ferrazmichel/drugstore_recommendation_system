@@ -1,0 +1,33 @@
+# Prometheus scraping configuration for the drugstore recommendation service
+# Add this to your Prometheus server's prometheus.yml
+
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  - job_name: "drugstore-recommendation-service"
+    metrics_path: "/metrics"
+    static_configs:
+      - targets: ["recommendation-service:8000"]
+        labels:
+          service: "drugstore-recommender"
+          environment: "production"
+
+  # BentoML metrics (if using BentoML serving)
+  - job_name: "drugstore-recommendation-bentoml"
+    metrics_path: "/metrics"
+    static_configs:
+      - targets: ["recommendation-service:3000"]
+        labels:
+          service: "drugstore-recommender-bentoml"
+          environment: "production"
+
+# Alerting rules
+rule_files:
+  - "alerts.yml"
+
+alerting:
+  alertmanagers:
+    - static_configs:
+        - targets: ["alertmanager:9093"]

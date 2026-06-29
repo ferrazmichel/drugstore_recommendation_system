@@ -1,0 +1,29 @@
+model:
+  user_embedding_dim: 128
+  item_embedding_dim: 128
+  hidden_layers: [256, 128]
+  dropout: 0.2
+  temperature: 0.05
+
+training:
+  batch_size: 1024
+  learning_rate: 0.001
+  epochs: 50
+  early_stopping_patience: 5
+  num_negatives: 10
+
+data:
+  interactions_table: "ml_features.user_product_interactions"
+  user_features_table: "ml_features.customer_profiles"
+  item_features_table: "ml_features.product_catalog"
+  train_split_date: "2025-01-01"
+  val_split_date: "2025-04-01"
+
+mlflow:
+  experiment_name: "drugstore_product_recommendation_two_tower"
+  tracking_uri: "databricks"
+
+serving:
+  ann_index_type: "faiss_ivf"
+  ann_nlist: 256
+  top_k_candidates: 100

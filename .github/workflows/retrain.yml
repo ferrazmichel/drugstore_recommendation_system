@@ -1,0 +1,90 @@
+name: Model Retraining Pipeline
+
+on:
+  schedule:
+    # Retrain weekly on Sundays at 2am UTC
+    - cron: "0 2 * * 0"
+  workflow_dispatch:
+    inputs:
+      model:
+        description: "Which model to retrain"
+        required: true
+        type: choice
+        options:
+          - two_tower
+          - ranker
+          - both
+      force_deploy:
+        description: "Deploy even if metrics don't improve"
+        required: false
+        type: boolean
+        default: false
+
+env:
+  PYTHON_VERSION: "3.10"
+  MLFLOW_TRACKING_URI: ${{ secrets.MLFLOW_TRACKING_URI }}
+
+jobs:
+  retrain:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Train Two-Tower model
+        if: github.event.inputs.model == 'two_tower' || github.event.inputs.model == 'both' || github.event_name == 'schedule'
+        run: |
+          python -m src.training.train_two_tower --config configs/two_tower.yaml
+        env:
+          MLFLOW_TRACKING_URI: ${{ secrets.MLFLOW_TRACKING_URI }}
+          DATABRICKS_TOKEN: ${{ secrets.DATABRICKS_TOKEN }}
+
+      - name: Train Ranker model
+        if: github.event.inputs.model == 'ranker' || github.event.inputs.model == 'both' || github.event_name == 'schedule'
+        run: |
+          python -m src.training.train_ranker --config configs/ranker.yaml
+        env:
+          MLFLOW_TRACKING_URI: ${{ secrets.MLFLOW_TRACKING_URI }}
+          DATABRICKS_TOKEN: ${{ secrets.DATABRICKS_TOKEN }}
+
+      - name: Evaluate model quality gate
+        id: quality_gate
+        run: |
+          python -c "
+          import mlflow
+          
+          # Check if new model beats current production
+          # client = mlflow.tracking.MlflowClient()
+          # Compare recall@100 for two_tower, ndcg@10 for ranker
+          # If new > old * 0.99 (allowing 1% regression tolerance):
+          #     print('::set-output name=passed::true')
+          # else:
+          #     print('::set-output name=passed::false')
+          print('Quality gate check (demo mode)')
+          "
+
+      - name: Register model to MLflow
+        if: steps.quality_gate.outputs.passed == 'true' || github.event.inputs.force_deploy == 'true'
+        run: |
+          echo "Registering model to MLflow Model Registry..."
+          # python scripts/register_model.py --stage=Staging
+
+      - name: Trigger deployment pipeline
+        if: steps.quality_gate.outputs.passed == 'true' || github.event.inputs.force_deploy == 'true'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            github.rest.actions.createWorkflowDispatch({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              workflow_id: 'ml_pipeline.yml',
+              ref: 'main',
+            })

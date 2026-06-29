@@ -1,0 +1,46 @@
+model:
+  type: "lightgbm"
+  objective: "lambdarank"
+  metric: "ndcg"
+  ndcg_eval_at: [5, 10, 20]
+  num_leaves: 63
+  learning_rate: 0.05
+  n_estimators: 500
+  min_child_samples: 50
+  subsample: 0.8
+  colsample_bytree: 0.8
+
+features:
+  user_features:
+    - user_activity_score
+    - user_category_affinity
+    - user_avg_order_value
+    - user_recency_days
+    - user_frequency_30d
+    - user_prescription_ratio
+    - user_brand_loyalty_score
+  product_features:
+    - product_category
+    - product_popularity_score
+    - product_avg_rating
+    - product_price_tier
+    - product_margin_tier
+    - product_stock_level
+    - product_is_prescription
+  interaction_features:
+    - two_tower_score
+    - historical_ctr
+    - replenishment_score
+    - complementary_score
+    - time_of_day
+    - day_of_week
+    - is_weekend
+    - seasonal_relevance
+
+training:
+  train_split_date: "2025-01-01"
+  val_split_date: "2025-04-01"
+
+mlflow:
+  experiment_name: "drugstore_product_recommendation_ranker"
+  tracking_uri: "databricks"

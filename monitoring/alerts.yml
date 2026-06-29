@@ -1,0 +1,82 @@
+# Alerting rules for the drugstore recommendation service
+groups:
+  - name: recommendation_service_alerts
+    rules:
+      # High latency alert
+      - alert: HighP99Latency
+        expr: histogram_quantile(0.99, rate(recommendation_request_duration_seconds_bucket[5m])) > 0.5
+        for: 5m
+        labels:
+          severity: warning
+          team: ml-platform
+        annotations:
+          summary: "Recommendation service P99 latency is above 500ms"
+          description: "P99 latency has been {{ $value }}s for the last 5 minutes"
+
+      # Critical latency
+      - alert: CriticalLatency
+        expr: histogram_quantile(0.99, rate(recommendation_request_duration_seconds_bucket[5m])) > 2.0
+        for: 2m
+        labels:
+          severity: critical
+          team: ml-platform
+        annotations:
+          summary: "CRITICAL: Recommendation service P99 > 2s"
+
+      # High error rate
+      - alert: HighErrorRate
+        expr: |
+          rate(recommendation_requests_total{status_code=~"5.."}[5m])
+          / rate(recommendation_requests_total[5m]) > 0.05
+        for: 3m
+        labels:
+          severity: critical
+          team: ml-platform
+        annotations:
+          summary: "Error rate above 5%"
+          description: "{{ $value | humanizePercentage }} of requests are failing"
+
+      # Low throughput (service may be down or degraded)
+      - alert: LowThroughput
+        expr: sum(rate(recommendation_requests_total[5m])) < 1
+        for: 10m
+        labels:
+          severity: warning
+          team: ml-platform
+        annotations:
+          summary: "Very low request throughput - service may be unhealthy"
+
+      # High cold-start ratio (feature store may be down)
+      - alert: HighColdStartRatio
+        expr: |
+          rate(cold_start_users_total[5m])
+          / rate(recommendation_requests_total[5m]) > 0.3
+        for: 5m
+        labels:
+          severity: warning
+          team: ml-platform
+        annotations:
+          summary: "30%+ of users getting cold-start fallback"
+          description: "Feature store may be unreachable or cache is stale"
+
+      # Model inference latency spike
+      - alert: ModelInferenceSlowdown
+        expr: histogram_quantile(0.95, rate(model_inference_duration_seconds_bucket[5m])) > 0.1
+        for: 5m
+        labels:
+          severity: warning
+          team: ml-platform
+        annotations:
+          summary: "Model inference P95 above 100ms"
+          description: "Model {{ $labels.model }} stage {{ $labels.stage }} is slow"
+
+      # Feature store errors
+      - alert: FeatureStoreErrors
+        expr: rate(feature_store_errors_total[5m]) > 0.1
+        for: 3m
+        labels:
+          severity: warning
+          team: ml-platform
+        annotations:
+          summary: "Feature store errors detected"
+          description: "Feature view {{ $labels.feature_view }}: {{ $labels.error_type }}"
