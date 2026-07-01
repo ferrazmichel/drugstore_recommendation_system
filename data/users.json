@@ -1,0 +1,371 @@
+[
+  {
+    "user_id":"user_carlos_fitness",
+    "name":"Carlos Silva",
+    "age":28,
+    "gender":"M",
+    "persona":"fitness_health",
+    "description":"Jovem esportista, foco em suplementa\u00e7\u00e3o e performance",
+    "preferred_categories":[
+      "supplements",
+      "wellness"
+    ],
+    "avg_order_value":120.0,
+    "purchase_frequency_days":21,
+    "brand_loyalty":0.8,
+    "price_sensitivity":0.3
+  },
+  {
+    "user_id":"user_ana_beauty",
+    "name":"Ana Oliveira",
+    "age":34,
+    "gender":"F",
+    "persona":"beauty_skincare",
+    "description":"Profissional focada em skincare e beleza premium",
+    "preferred_categories":[
+      "beauty",
+      "hygiene"
+    ],
+    "avg_order_value":95.0,
+    "purchase_frequency_days":14,
+    "brand_loyalty":0.9,
+    "price_sensitivity":0.2
+  },
+  {
+    "user_id":"user_roberto_family",
+    "name":"Roberto Mendes",
+    "age":42,
+    "gender":"M",
+    "persona":"family_medications",
+    "description":"Pai de fam\u00edlia, compras pr\u00e1ticas de medicamentos e baby",
+    "preferred_categories":[
+      "medications",
+      "baby",
+      "hygiene"
+    ],
+    "avg_order_value":65.0,
+    "purchase_frequency_days":10,
+    "brand_loyalty":0.5,
+    "price_sensitivity":0.7
+  },
+  {
+    "user_id":"user_bg_000",
+    "name":"User 0",
+    "age":56,
+    "gender":"F",
+    "persona":"general",
+    "description":"Background user",
+    "preferred_categories":[
+      "baby",
+      "beauty"
+    ],
+    "avg_order_value":59.16,
+    "purchase_frequency_days":22,
+    "brand_loyalty":0.78,
+    "price_sensitivity":0.31
+  },
+  {
+    "user_id":"user_bg_001",
+    "name":"User 1",
+    "age":42,
+    "gender":"F",
+    "persona":"general",
+    "description":"Background user",
+    "preferred_categories":[
+      "medications",
+      "supplements"
+    ],
+    "avg_order_value":79.33,
+    "purchase_frequency_days":30,
+    "brand_loyalty":0.33,
+    "price_sensitivity":0.59
+  },
+  {
+    "user_id":"user_bg_002",
+    "name":"User 2",
+    "age":23,
+    "gender":"F",
+    "persona":"general",
+    "description":"Background user",
+    "preferred_categories":[
+      "wellness",
+      "medications"
+    ],
+    "avg_order_value":117.39,
+    "purchase_frequency_days":10,
+    "brand_loyalty":0.45,
+    "price_sensitivity":0.31
+  },
+  {
+    "user_id":"user_bg_003",
+    "name":"User 3",
+    "age":47,
+    "gender":"M",
+    "persona":"general",
+    "description":"Background user",
+    "preferred_categories":[
+      "supplements",
+      "beauty"
+    ],
+    "avg_order_value":63.43,
+    "purchase_frequency_days":14,
+    "brand_loyalty":0.82,
+    "price_sensitivity":0.25
+  },
+  {
+    "user_id":"user_bg_004",
+    "name":"User 4",
+    "age":23,
+    "gender":"M",
+    "persona":"general",
+    "description":"Background user",
+    "preferred_categories":[
+      "baby",
+      "medications"
+    ],
+    "avg_order_value":146.28,
+    "purchase_frequency_days":14,
+    "brand_loyalty":0.4,
+    "price_sensitivity":0.49
+  },
+  {
+    "user_id":"user_bg_005",
+    "name":"User 5",
+    "age":23,
+    "gender":"M",
+    "persona":"general",
+    "description":"Background user",
+    "preferred_categories":[
+      "beauty",
+      "supplements"
+    ],
+    "avg_order_value":75.48,
+    "purchase_frequency_days":19,
+    "brand_loyalty":0.46,
+    "price_sensitivity":0.67
+  },
+  {
+    "user_id":"user_bg_006",
+    "name":"User 6",
+    "age":47,
+    "gender":"F",
+    "persona":"general",
+    "description":"Background user",
+    "preferred_categories":[
+      "supplements",
+      "hygiene"
+    ],
+    "avg_order_value":48.58,
+    "purchase_frequency_days":16,
+    "brand_loyalty":0.43,
+    "price_sensitivity":0.24
+  },
+  {
+    "user_id":"user_bg_007",
+    "name":"User 7",
+    "age":23,
+    "gender":"F",
+    "persona":"general",
+    "description":"Background user",
+    "preferred_categories":[
+      "wellness",
+      "baby"
+    ],
+    "avg_order_value":36.86,
+    "purchase_frequency_days":25,
+    "brand_loyalty":0.59,
+    "price_sensitivity":0.75
+  },
+  {
+    "user_id":"user_bg_008",
+    "name":"User 8",
+    "age":23,
+    "gender":"M",
+    "persona":"general",
+    "description":"Background user",
+    "preferred_categories":[
+      "baby",
+      "beauty"
+    ],
+    "avg_order_value":132.16,
+    "purchase_frequency_days":9,
+    "brand_loyalty":0.66,
+    "price_sensitivity":0.61
+  },
+  {
+    "user_id":"user_bg_009",
+    "name":"User 9",
+    "age":27,
+    "gender":"M",
+    "persona":"general",
+    "description":"Background user",
+    "preferred_categories":[
+      "beauty",
+      "supplements"
+    ],
+    "avg_order_value":99.47,
+    "purchase_frequency_days":8,
+    "brand_loyalty":0.67,
+    "price_sensitivity":0.45
+  },
+  {
+    "user_id":"user_bg_010",
+    "name":"User 10",
+    "age":53,
+    "gender":"F",
+    "persona":"general",
+    "description":"Background user",
+    "preferred_categories":[
+      "baby",
+      "wellness"
+    ],
+    "avg_order_value":142.16,
+    "purchase_frequency_days":13,
+    "brand_loyalty":0.7,
+    "price_sensitivity":0.39
+  },
+  {
+    "user_id":"user_bg_011",
+    "name":"User 11",
+    "age":28,
+    "gender":"F",
+    "persona":"general",
+    "description":"Background user",
+    "preferred_categories":[
+      "hygiene",
+      "supplements"
+    ],
+    "avg_order_value":84.87,
+    "purchase_frequency_days":9,
+    "brand_loyalty":0.31,
+    "price_sensitivity":0.57
+  },
+  {
+    "user_id":"user_bg_012",
+    "name":"User 12",
+    "age":24,
+    "gender":"M",
+    "persona":"general",
+    "description":"Background user",
+    "preferred_categories":[
+      "baby",
+      "medications"
+    ],
+    "avg_order_value":90.71,
+    "purchase_frequency_days":11,
+    "brand_loyalty":0.86,
+    "price_sensitivity":0.73
+  },
+  {
+    "user_id":"user_bg_013",
+    "name":"User 13",
+    "age":38,
+    "gender":"M",
+    "persona":"general",
+    "description":"Background user",
+    "preferred_categories":[
+      "beauty",
+      "hygiene"
+    ],
+    "avg_order_value":82.58,
+    "purchase_frequency_days":24,
+    "brand_loyalty":0.72,
+    "price_sensitivity":0.57
+  },
+  {
+    "user_id":"user_bg_014",
+    "name":"User 14",
+    "age":20,
+    "gender":"F",
+    "persona":"general",
+    "description":"Background user",
+    "preferred_categories":[
+      "wellness",
+      "baby"
+    ],
+    "avg_order_value":141.81,
+    "purchase_frequency_days":10,
+    "brand_loyalty":0.86,
+    "price_sensitivity":0.28
+  },
+  {
+    "user_id":"user_bg_015",
+    "name":"User 15",
+    "age":55,
+    "gender":"M",
+    "persona":"general",
+    "description":"Background user",
+    "preferred_categories":[
+      "medications",
+      "wellness"
+    ],
+    "avg_order_value":62.68,
+    "purchase_frequency_days":26,
+    "brand_loyalty":0.43,
+    "price_sensitivity":0.41
+  },
+  {
+    "user_id":"user_bg_016",
+    "name":"User 16",
+    "age":52,
+    "gender":"F",
+    "persona":"general",
+    "description":"Background user",
+    "preferred_categories":[
+      "wellness",
+      "hygiene"
+    ],
+    "avg_order_value":60.13,
+    "purchase_frequency_days":8,
+    "brand_loyalty":0.36,
+    "price_sensitivity":0.45
+  },
+  {
+    "user_id":"user_bg_017",
+    "name":"User 17",
+    "age":20,
+    "gender":"F",
+    "persona":"general",
+    "description":"Background user",
+    "preferred_categories":[
+      "hygiene",
+      "medications"
+    ],
+    "avg_order_value":122.53,
+    "purchase_frequency_days":27,
+    "brand_loyalty":0.89,
+    "price_sensitivity":0.3
+  },
+  {
+    "user_id":"user_bg_018",
+    "name":"User 18",
+    "age":47,
+    "gender":"M",
+    "persona":"general",
+    "description":"Background user",
+    "preferred_categories":[
+      "supplements",
+      "baby"
+    ],
+    "avg_order_value":43.42,
+    "purchase_frequency_days":29,
+    "brand_loyalty":0.84,
+    "price_sensitivity":0.53
+  },
+  {
+    "user_id":"user_bg_019",
+    "name":"User 19",
+    "age":55,
+    "gender":"M",
+    "persona":"general",
+    "description":"Background user",
+    "preferred_categories":[
+      "hygiene",
+      "baby"
+    ],
+    "avg_order_value":81.57,
+    "purchase_frequency_days":8,
+    "brand_loyalty":0.48,
+    "price_sensitivity":0.74
+  }
+]

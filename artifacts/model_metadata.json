@@ -1,0 +1,9 @@
+{
+  "model_version": "v1.0.0",
+  "trained_at": "2026-06-30T15:26:50.563772",
+  "num_products": 67,
+  "num_users": 23,
+  "embedding_dim": 64,
+  "best_val_loss": 3.81876548131307,
+  "epochs_trained": 30
+}
