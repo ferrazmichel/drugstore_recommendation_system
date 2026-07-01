@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FarmaVida - Sua Farmácia Online</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo" onclick="navigate('home')" style="cursor:pointer">
+                <span class="logo-icon">💊</span>
+                <h1>FarmaVida</h1>
+            </div>
+            <nav class="nav">
+                <a href="#" onclick="navigate('home')" class="nav-link active" data-page="home">Início</a>
+                <a href="#" onclick="navigate('products')" class="nav-link" data-page="products">Produtos</a>
+            </nav>
+            <div class="header-right">
+                <div class="user-selector">
+                    <span class="user-icon">👤</span>
+                    <select id="userSelect" onchange="onUserChange()">
+                        <option value="">Selecione cliente...</option>
+                    </select>
+                </div>
+                <button class="cart-btn" onclick="navigate('cart')">
+                    🛒 <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="toast" id="toast"></div>
+
+    <!-- HOME -->
+    <main id="page-home" class="page active">
+        <div class="container">
+            <div class="hero">
+                <h2>Sua saúde, entregue com inteligência</h2>
+                <p>Recomendações personalizadas por AI para você e sua família</p>
+                <button class="btn-hero" onclick="navigate('products')">Ver Produtos</button>
+            </div>
+            <section class="section-block">
+                <h3>👤 Selecione seu perfil</h3>
+                <div class="persona-cards" id="personaCards"></div>
+            </section>
+            <section class="section-block" id="homeRecsSection" style="display:none">
+                <div class="section-header"><h3>🎯 Recomendado para você</h3><span class="badge-ai">AI</span></div>
+                <div class="carousel" id="homeRecs"></div>
+            </section>
+            <section class="section-block">
+                <h3>🔥 Mais Vendidos</h3>
+                <div class="carousel" id="popularProducts"></div>
+            </section>
+            <section class="section-block">
+                <h3>📂 Categorias</h3>
+                <div class="category-grid">
+                    <div class="category-card" onclick="navigate('products');setTimeout(()=>filterProducts('medications'),50)"><span>💊</span><span>Medicamentos</span></div>
+                    <div class="category-card" onclick="navigate('products');setTimeout(()=>filterProducts('beauty'),50)"><span>💄</span><span>Beleza</span></div>
+                    <div class="category-card" onclick="navigate('products');setTimeout(()=>filterProducts('hygiene'),50)"><span>🧴</span><span>Higiene</span></div>
+                    <div class="category-card" onclick="navigate('products');setTimeout(()=>filterProducts('supplements'),50)"><span>💪</span><span>Suplementos</span></div>
+                    <div class="category-card" onclick="navigate('products');setTimeout(()=>filterProducts('baby'),50)"><span>👶</span><span>Bebê</span></div>
+                    <div class="category-card" onclick="navigate('products');setTimeout(()=>filterProducts('wellness'),50)"><span>❤️</span><span>Bem-estar</span></div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- PRODUCTS -->
+    <main id="page-products" class="page">
+        <div class="container">
+            <h2>Nossos Produtos</h2>
+            <div class="toolbar">
+                <div class="filters" id="categoryFilters">
+                    <button class="filter-btn active" onclick="filterProducts('all')">Todos</button>
+                    <button class="filter-btn" onclick="filterProducts('medications')">💊 Medicamentos</button>
+                    <button class="filter-btn" onclick="filterProducts('beauty')">💄 Beleza</button>
+                    <button class="filter-btn" onclick="filterProducts('hygiene')">🧴 Higiene</button>
+                    <button class="filter-btn" onclick="filterProducts('supplements')">💪 Suplementos</button>
+                    <button class="filter-btn" onclick="filterProducts('baby')">👶 Bebê</button>
+                    <button class="filter-btn" onclick="filterProducts('wellness')">❤️ Bem-estar</button>
+                </div>
+                <input type="text" id="searchInput" placeholder="Buscar produtos..." oninput="searchProducts()" class="search-input">
+            </div>
+            <!-- Browsing recs (user+cart aware) -->
+            <section class="section-block" id="browseRecsSection" style="display:none">
+                <div class="section-header"><h3>🎯 Sugerido para você</h3><span class="badge-ai">AI + Carrinho</span></div>
+                <div class="carousel" id="browseRecs"></div>
+            </section>
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+    </main>
+
+    <!-- PRODUCT DETAIL -->
+    <main id="page-detail" class="page">
+        <div class="container">
+            <button class="back-btn" onclick="navigate(lastPage||'products')">← Voltar</button>
+            <div id="productDetail"></div>
+            <section class="section-block" id="detailCopurchaseSection">
+                <div class="section-header"><h3>🛍️ Frequentemente comprados juntos</h3><span class="badge-copurchase">Comprados Juntos</span></div>
+                <div class="carousel" id="detailCopurchase"></div>
+            </section>
+            <section class="section-block" id="detailUserRecsSection" style="display:none">
+                <div class="section-header"><h3>🎯 Recomendado para você</h3><span class="badge-ai">AI</span></div>
+                <div class="carousel" id="detailUserRecs"></div>
+            </section>
+        </div>
+    </main>
+
+    <!-- CART -->
+    <main id="page-cart" class="page">
+        <div class="container">
+            <h2>🛒 Seu Carrinho</h2>
+            <div class="cart-layout">
+                <div class="cart-items" id="cartItems"></div>
+                <div class="cart-sidebar" id="cartSidebar" style="display:none">
+                    <div class="cart-summary">
+                        <h3>Resumo do Pedido</h3>
+                        <div class="summary-line"><span>Subtotal</span><span id="cartSubtotal">R$ 0,00</span></div>
+                        <div class="summary-line"><span>Frete</span><span class="text-green">Grátis</span></div>
+                        <div class="summary-line total"><span>Total</span><span id="cartTotal">R$ 0,00</span></div>
+                        <button class="btn-checkout" onclick="showToast('✅ Pedido finalizado com sucesso!')">Finalizar Pedido</button>
+                        <button class="btn-outline" onclick="navigate('products')">Continuar Comprando</button>
+                    </div>
+                </div>
+            </div>
+            <section class="section-block" id="cartRecsSection" style="display:none">
+                <div class="section-header"><h3>🤝 Quem comprou esses itens também levou</h3><span class="badge-copurchase">Comprados Juntos</span></div>
+                <div class="carousel" id="cartRecs"></div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>FarmaVida © 2025 — Drugstore Recommendation System</p>
+            <p class="tech-stack">Two-Tower Neural Network • Co-Purchase Matrix • FastAPI • Azure</p>
+        </div>
+    </footer>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
