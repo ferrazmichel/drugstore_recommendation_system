@@ -23,6 +23,8 @@
 14. [Load & Stress Testing (Locust + k6)](#14-load--stress-testing-locust--k6)
 15. [Containerization (Docker)](#15-containerization-docker)
 16. [Domain-Specific Design Decisions](#16-domain-specific-design-decisions)
+17. [MLOps Production System (Active)](#17-mlops-production-system-active)
+18. [Azure Deployment Architecture](#18-azure-deployment-architecture)
 
 ---
 
@@ -731,26 +733,51 @@ The `check_sla` listener runs after the test and exits with code 1 if any SLA th
 
 ## 15. Containerization (Docker)
 
-**File:** `Dockerfile`
+**Files:** `Dockerfile.prod`, `Dockerfile.mlflow`, `Dockerfile.orchestrator`
 
 ### What is Docker?
 
 Docker packages the application and all its dependencies into a container that runs identically on any machine.
 
-### Our Dockerfile
+### Our Dockerfiles
 
+**`Dockerfile.prod`** — Production API server:
 ```dockerfile
-FROM python:3.10-slim          # Minimal Python image (< 200MB vs 1GB for full)
+FROM python:3.11-slim
 WORKDIR /app
 COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt   # --no-cache-dir reduces image size
+RUN pip install --no-cache-dir -r requirements.txt
 COPY src/ ./src/
 COPY configs/ ./configs/
+COPY static/ ./static/
 EXPOSE 8000
-CMD ["uvicorn", "src.serving.app:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "4"]
+CMD ["uvicorn", "src.serving.recommendation_api:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "4"]
 ```
 
-4 Uvicorn workers = 4 parallel request handlers. Adjust based on CPU cores.
+**`Dockerfile.mlflow`** — MLflow tracking server:
+```dockerfile
+FROM python:3.11-slim
+RUN pip install mlflow==2.16.2
+WORKDIR /app
+RUN mkdir -p /app/mlruns /app/mlartifacts
+EXPOSE 5000
+ENTRYPOINT ["mlflow", "server", "--host", "0.0.0.0", "--port", "5000", \
+            "--backend-store-uri", "sqlite:///app/mlflow.db", \
+            "--default-artifact-root", "/app/mlartifacts"]
+```
+
+**`Dockerfile.orchestrator`** — Background MLOps worker:
+```dockerfile
+FROM python:3.11-slim
+WORKDIR /app
+COPY requirements-orchestrator.txt .
+RUN pip install --no-cache-dir -r requirements-orchestrator.txt
+COPY src/ ./src/
+COPY data/ ./data/
+CMD ["python", "-m", "src.orchestrator.main"]
+```
+
+4 Uvicorn workers in the API = 4 parallel request handlers. The orchestrator runs a single process in an infinite loop.
 
 ---
 
@@ -769,6 +796,175 @@ CMD ["uvicorn", "src.serving.app:app", "--host", "0.0.0.0", "--port", "8000", "-
 | Brand loyalty is common in pharma | Herfindahl brand loyalty score |
 | Margin optimization for business | `product_margin_tier` as ranker feature |
 | New products constantly added | Catalog health monitor + automated re-indexing alerts |
+
+---
+
+*This document covers every component in the project. Use it as a reference for studying and interview preparation.*
+
+---
+
+## 17. MLOps Production System (Active)
+
+**Files:** `src/orchestrator/main.py`, `src/simulation/engine.py`, `src/monitoring/monitoring_pipeline.py`, `src/training/retrain_pipeline.py`, `src/database/models.py`
+
+### What is this?
+
+A **complete, autonomous ML monitoring and retraining system** running in production on Azure. Unlike the scaffolded components in earlier sections (Prometheus, Feast, CI/CD), this system is fully deployed and actively running 24/7.
+
+### How it differs from the scaffolded components
+
+| Aspect | Scaffolded (Sections 11-13) | Active MLOps (This section) |
+|--------|---------------------------|----------------------------|
+| Status | Code exists, not wired | **Running in production** |
+| Monitoring | Prometheus metrics (request-level) | ML metrics (model quality, drift, business) |
+| Drift detection | KS-test scaffold | 4 statistical tests running every cycle |
+| Retraining | CI/CD conceptual | Automatic, drift-triggered, produces versioned models |
+| Where it runs | Nowhere (needs infrastructure) | Azure Container App (background worker) |
+
+### Architecture
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│               MLOps Orchestrator (15-min cycles)            │
+├─────────────────────────────────────────────────────────────┤
+│                                                             │
+│  ┌──────────────┐    ┌──────────────┐    ┌──────────────┐ │
+│  │  Simulation  │───▶│  Monitoring  │───▶│  Retraining  │ │
+│  │   Engine     │    │   Pipeline   │    │   Pipeline   │ │
+│  │              │    │              │    │   (if drift)  │ │
+│  │ 50-200 inter │    │ 4 drift tests│    │              │ │
+│  │ per cycle    │    │ 6+ metrics   │    │ 30 epochs    │ │
+│  └──────────────┘    └──────────────┘    │ auto-version │ │
+│         │                   │             └──────────────┘ │
+│         ▼                   ▼                    │         │
+│  ┌──────────────────────────────────────────────────────┐ │
+│  │              SQLite Database (8 tables)                │ │
+│  │  interactions | metrics | drift_logs | model_versions │ │
+│  └──────────────────────────────────────────────────────┘ │
+│         │                   │                    │         │
+│         ▼                   ▼                    ▼         │
+│  ┌──────────────────────────────────────────────────────┐ │
+│  │              MLflow (Remote Server)                    │ │
+│  │  farmavida_daily_monitoring | farmavida_retraining    │ │
+│  └──────────────────────────────────────────────────────┘ │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+```
+
+### Simulation Engine — Realistic E-commerce Data Generation
+
+The simulation engine generates realistic interaction patterns that include intentional drift scenarios:
+
+| Drift Scenario | Days Active | What Changes | Why |
+|---------------|-------------|--------------|-----|
+| `seasonal_beauty` | 15–30 | Beauty products ×3 weight | Tests category distribution shift |
+| `fitness_trend` | 25–45 | Supplements ×2.5 weight | Tests gradual concept drift |
+| `cold_season_meds` | 40–60 | Medications ×2 weight | Tests prediction distribution change |
+| `new_user_cohort` | 20+ | 2–4 extra new users/cycle | Tests user behavior shift |
+
+This is critical because **you can't test drift detection without actual drift**. The scenarios create statistically detectable shifts that the monitoring pipeline must catch.
+
+### Drift Detection — Four Statistical Tests
+
+| Detector | Test | What it monitors | Alert threshold |
+|----------|------|------------------|-----------------|
+| Category drift | Chi-squared (χ²) | Product category distribution vs. reference | p-value < 0.05 |
+| Prediction drift | PSI (Population Stability Index) | Model score distribution | PSI > 0.25 (critical), > 0.15 (warning) |
+| Concept drift | Conversion monitoring | 3-day rolling conversion vs. baseline | Drop > 30% |
+| Rating drift | KS-test (Kolmogorov-Smirnov) | Rating value distribution | p-value < 0.01 |
+
+**Alert escalation:** When ≥2 detectors fire simultaneously → `retrain_trigger` alert → automatic retraining.
+
+### PSI (Population Stability Index)
+
+$$PSI = \sum_{i=1}^{k} (p_i - q_i) \cdot \ln\left(\frac{p_i}{q_i}\right)$$
+
+Where $p_i$ and $q_i$ are the proportions in bin $i$ for new and reference distributions.
+
+| PSI Value | Interpretation |
+|-----------|---------------|
+| < 0.10 | No significant change |
+| 0.10 – 0.25 | Moderate shift (warning) |
+| > 0.25 | Significant shift (action required) |
+
+### Automatic Retraining Pipeline
+
+When triggered (by drift or schedule), the pipeline:
+
+1. **Prepares data** from all accumulated interactions (positive pairs from purchases + high ratings)
+2. **Trains a new Two-Tower model** (32-dim user, 24-dim product, 64-dim embedding, [128,64] hidden)
+3. **Evaluates** against validation set (hit_rate@10, NDCG@10, coverage)
+4. **Versions** the model (v1.0.N+1) and registers in DB
+5. **Logs** everything to MLflow (farmavida_retraining experiment)
+
+Model versioning follows semantic: `v1.0.{patch}` where patch auto-increments. Shadow scoring is available for champion/challenger comparison.
+
+### Key Technical Decisions
+
+| Decision | Why |
+|----------|-----|
+| SQLite over PostgreSQL | Azure Container Apps don't support TCP connectivity between containers reliably |
+| 15-min cycles (not real-time) | Batch processing gives stable statistical windows; real-time drift detection is noisy |
+| 4 drift tests (not 1) | Different drift types need different tests; ensemble approach reduces false positives |
+| Auto-retrain (not manual) | Demonstrates closed-loop MLOps; human-in-the-loop via alert emails |
+| Simulation (not real users) | Portfolio project — simulated data allows demonstrating full MLOps without real traffic |
+
+---
+
+## 18. Azure Deployment Architecture
+
+### Container Apps Setup
+
+| Container App | Ingress | Port | Purpose |
+|--------------|---------|------|---------|
+| `farmavida-api` | External | 8000 | FastAPI + Two-Tower Model + Frontend SPA |
+| `farmavida-mlflow` | External | 5000 | MLflow Tracking Server (SQLite backend) |
+| `farmavida-grafana` | External | 3000 | Grafana 11.1 with 9 ML monitoring panels |
+| `farmavida-postgres` | Internal (TCP) | 5432 | PostgreSQL (available but not actively used) |
+| `farmavida-orchestrator` | None | — | Background MLOps worker (15-min cycles) |
+
+### Docker Images (3 Dockerfiles)
+
+| Dockerfile | Image | What it builds |
+|-----------|-------|---------------|
+| `Dockerfile.prod` | `farmavida-api:v3` | FastAPI production server with model artifacts |
+| `Dockerfile.mlflow` | `farmavida-mlflow:v3` | Custom MLflow server with SQLite + proper ENTRYPOINT |
+| `Dockerfile.orchestrator` | `farmavida-orchestrator:v2` | MLOps worker with all pipeline dependencies |
+
+### Infrastructure
+
+- **Resource Group:** `rg-farmavida`
+- **Container Environment:** `farmavida-env` (East US 2)
+- **Container Registry:** `farmavidacr.azurecr.io` (Basic SKU, admin enabled)
+- **Grafana Dashboard:** 9 panels (hit_rate, coverage, diversity, drift scores, alerts timeline, model versions, conversion)
+
+### Deployment Commands
+
+```bash
+# Build and push API
+az acr build --registry farmavidacr --image farmavida-api:v3 --file Dockerfile.prod .
+
+# Build and push MLflow
+az acr build --registry farmavidacr --image farmavida-mlflow:v3 --file Dockerfile.mlflow .
+
+# Build and push Orchestrator
+az acr build --registry farmavidacr --image farmavida-orchestrator:v2 --file Dockerfile.orchestrator .
+
+# Update container apps
+az containerapp update --name farmavida-api --resource-group rg-farmavida \
+  --image farmavidacr.azurecr.io/farmavida-api:v3
+
+az containerapp update --name farmavida-orchestrator --resource-group rg-farmavida \
+  --image farmavidacr.azurecr.io/farmavida-orchestrator:v2
+```
+
+### Production URLs
+
+| Service | URL |
+|---------|-----|
+| API | https://farmavida-api.politetree-367e02b0.eastus2.azurecontainerapps.io/ |
+| MLflow | https://farmavida-mlflow.politetree-367e02b0.eastus2.azurecontainerapps.io/ |
+| Grafana | https://farmavida-grafana.politetree-367e02b0.eastus2.azurecontainerapps.io/ |
 
 ---
 

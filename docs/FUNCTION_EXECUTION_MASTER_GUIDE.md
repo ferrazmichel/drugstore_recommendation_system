@@ -1,11 +1,12 @@
 # Drugstore Recommendation System — Function Execution Master Guide
 
 ## Goal of this guide
-This document explains, in execution order, how this project runs from data generation through model training to production serving — covering every function called, where it runs, and what triggers it.
+This document explains, in execution order, how this project runs from data generation through model training to production serving and continuous ML monitoring — covering every function called, where it runs, and what triggers it.
 
-The system operates in **two phases**:
+The system operates in **three phases**:
 1. **Offline phase** (data gen → training → artifact export)
 2. **Online phase** (API serving with real-time inference)
+3. **MLOps phase** (continuous monitoring → drift detection → auto-retraining)
 
 ---
 
@@ -34,9 +35,29 @@ az acr build --registry farmavidacr --image farmavida-api:v3 --file Dockerfile.p
 az containerapp update --name farmavida-api --resource-group rg-farmavida --image farmavidacr.azurecr.io/farmavida-api:v3
 ```
 
-### 1.3 Production URL
+### 1.3 MLOps monitoring loop (continuous)
+```bash
+# Local testing (fast cycles)
+DATABASE_URL="sqlite:///data/farmavida_monitoring.db" \
+MLFLOW_TRACKING_URI="https://farmavida-mlflow.politetree-367e02b0.eastus2.azurecontainerapps.io" \
+CYCLE_INTERVAL_SECONDS=30 \
+python -m src.orchestrator.main
+
+# Production (Docker/Azure — 15-min cycles)
+az acr build --registry farmavidacr --image farmavida-orchestrator:v2 --file Dockerfile.orchestrator .
+az containerapp create --name farmavida-orchestrator ...
 ```
-https://farmavida-api.politetree-367e02b0.eastus2.azurecontainerapps.io/
+
+### 1.4 Database seeding (run once before orchestrator)
+```bash
+DATABASE_URL="sqlite:///data/farmavida_monitoring.db" python -m src.database.seed
+```
+
+### 1.5 Production URLs
+```
+API:      https://farmavida-api.politetree-367e02b0.eastus2.azurecontainerapps.io/
+MLflow:   https://farmavida-mlflow.politetree-367e02b0.eastus2.azurecontainerapps.io/
+Grafana:  https://farmavida-grafana.politetree-367e02b0.eastus2.azurecontainerapps.io/  (admin/FarmaVida2026)
 ```
 
 ---
@@ -390,7 +411,8 @@ CMD ["python", "-m", "uvicorn", "src.serving.recommendation_api:app", "--host", 
 
 ## 8) MLflow Tracking
 
-**Where:** Local `./mlruns/` directory (no remote server needed).
+### 8.1 Local training tracking
+**Where:** Local `./mlruns/` directory (for initial model training).
 
 **What's logged per training run:**
 - Parameters: user_dim, item_dim, embedding_dim, hidden_dims, lr, batch_size, epochs, temperature
@@ -400,9 +422,225 @@ CMD ["python", "-m", "uvicorn", "src.serving.recommendation_api:app", "--host", 
 
 **View:** `mlflow ui` (opens at http://localhost:5000)
 
+### 8.2 Remote monitoring tracking (Azure)
+**Where:** `https://farmavida-mlflow.politetree-367e02b0.eastus2.azurecontainerapps.io/`
+
+**Experiments:**
+- `farmavida_daily_monitoring` — daily metrics logged by orchestrator (hit_rate, coverage, drift scores)
+- `farmavida_retraining` — retraining runs (train_loss, val_loss, eval metrics per epoch)
+
+**What's logged per monitoring cycle:**
+- Metrics: hit_rate_10, coverage, diversity, conversion_rate, total_purchases, avg_rating
+- Drift metrics: drift_{feature}_score, drift_{feature}_drifted (0/1)
+- Params: sim_day, n_drift_signals, n_drifted
+
+**What's logged per retraining run:**
+- Metrics (per epoch): train_loss, val_loss
+- Eval metrics: eval_hit_rate_10, eval_ndcg_10, eval_coverage
+- Params: sim_day, n_train_samples, architecture details
+
 ---
 
-## 9) Architectural Components (Scaffolded, Not Active)
+## 9) MLOps Orchestrator Flow
+
+### File: `src/orchestrator/main.py`
+
+**Entry point:** `if __name__ == "__main__"` → `main()` → `MLOpsOrchestrator().run()`
+
+### 9.1 Initialization
+1. `_setup_signal_handlers()` → registers SIGINT/SIGTERM for graceful shutdown
+2. `_setup_mlflow()` → `mlflow.set_tracking_uri(MLFLOW_TRACKING_URI)`
+3. `init_db()` → creates all SQLAlchemy tables if they don't exist
+
+### 9.2 Main loop (runs indefinitely)
+```
+while self.running:
+    _run_cycle()
+    sleep(CYCLE_INTERVAL_SECONDS)  # 900s = 15 minutes
+```
+
+### 9.3 Per-cycle execution (`_run_cycle()`)
+
+**Step 1: Simulate day**
+- Calls `run_simulation_day()` → returns `{sim_day, total_interactions, new_users, orders}`
+- Generates 50–200 interactions, 0–2 new users, groups purchases into orders
+- Writes all interactions to `interactions` table in SQLite
+
+**Step 2: Run monitoring**
+- Calls `run_monitoring(sim_day)` → returns `{metrics, drift_results, alerts}`
+- Computes: hit_rate_10, ndcg_10, coverage, diversity, conversion_rate, avg_rating
+- Runs drift detectors: category_drift (chi²), prediction_drift (PSI), concept_drift, rating_drift (KS)
+- Writes to `metric_logs` and `drift_logs` tables
+
+**Step 3: Log to MLflow**
+- `_log_to_mlflow(sim_day, metrics, drift_results)`
+- Creates MLflow run named `day_{N}` in `farmavida_daily_monitoring` experiment
+- Logs all numeric metrics with `step=sim_day`
+- Logs drift scores and drifted flags
+
+**Step 4: Send alerts**
+- If any alerts triggered: `send_alert_email(alerts, sim_day)`
+- Tries Azure Communication Services first, falls back to SMTP
+- Writes to `alert_logs` table regardless of email delivery
+
+**Step 5: Check retraining**
+- Triggered if: any alert has `alert_type == "retrain_trigger"` OR `_scheduled_retrain()` is True
+- Scheduled retrain: every 14 days since last model, or after 7 days if no model exists
+- Calls `run_retraining(sim_day)` → returns `{version, val_loss, hit_rate_10}` or None
+
+**Where it runs:** Azure Container App `farmavida-orchestrator` (no ingress, background worker).
+
+---
+
+## 10) Simulation Engine Flow
+
+### File: `src/simulation/engine.py`
+
+**Entry point:** `run_simulation_day(sim_day=None)` → `SimulationEngine.run()`
+
+### 10.1 Day setup
+1. Auto-increments `sim_day` from last interaction in DB (or starts at 1)
+2. Determines `n_interactions` = random(50, 200)
+3. Determines `n_new_users` = random(0, 2)
+
+### 10.2 Drift scenarios (modify product selection weights)
+Active scenarios injected at specific day ranges:
+- **seasonal_beauty** (day 15–30): boosts beauty category weight ×3
+- **fitness_trend** (day 25–45): boosts supplements ×2.5
+- **cold_season_meds** (day 40–60): boosts medications ×2
+- **new_user_cohort** (day 20+): adds 2–4 extra new users
+
+### 10.3 Interaction generation
+For each interaction:
+1. Select user (existing, weighted by activity) or create new user
+2. Select product (weighted by category affinity × persona × drift boost)
+3. Determine type: view (60%), click (25%), add_to_cart (10%), purchase (4%), rating (1%)
+4. If purchase: group into order (shared `order_id` within same user session)
+5. Write `Interaction` record to DB with `sim_day`, `timestamp`, `session_id`
+
+### 10.4 New user creation
+- Random persona from weighted distribution
+- Name from locale-appropriate generator
+- Inserted into `users` table with feature vector
+
+**Where it runs:** Called by orchestrator per cycle (inside Container App).
+
+---
+
+## 11) Monitoring Pipeline Flow
+
+### File: `src/monitoring/monitoring_pipeline.py`
+
+**Entry point:** `run_monitoring(sim_day)` → returns `{metrics, drift_results, alerts}`
+
+### 11.1 Metric computation
+1. Query today's interactions from DB: `SELECT * FROM interactions WHERE sim_day = ?`
+2. Compute recommendation metrics:
+   - `hit_rate_10`: fraction of users whose purchased items appear in model's top-10
+   - `ndcg_10`: normalized discounted cumulative gain at position 10
+   - `coverage`: fraction of catalog recommended (unique products in top-10 across all users)
+   - `diversity`: avg intra-list dissimilarity (1 - avg cosine sim between recommended pairs)
+3. Compute business metrics:
+   - `conversion_rate`: purchases / total_interactions
+   - `avg_rating`: mean of today's rating interactions
+   - `total_purchases`: count of purchase events
+4. Write each metric to `metric_logs` table
+
+### 11.2 Drift detection (runs after day 5 to have baseline)
+1. **category_drift** (chi-squared):
+   - Compare today's category distribution vs. historical (day 0 reference)
+   - Threshold: p-value < 0.05 → drift detected
+2. **prediction_drift** (PSI):
+   - Compare model score distribution (today vs. reference window)
+   - Warning > 0.15, Critical > 0.25
+3. **concept_drift** (conversion monitoring):
+   - Compare 3-day rolling conversion rate vs. historical baseline
+   - Alert if drop > 30%
+4. **rating_drift** (KS test):
+   - Kolmogorov-Smirnov test on rating distributions
+   - Alert if p-value < 0.01
+
+### 11.3 Alert generation
+- For each drift signal exceeding threshold → create alert record
+- Severity levels: `warning` (soft threshold), `critical` (hard threshold)
+- Special alert: "Multiple drift signals (≥2/4). Retraining recommended." → `alert_type = "retrain_trigger"`
+
+**Where it runs:** Called by orchestrator per cycle.
+
+---
+
+## 12) Retraining Pipeline Flow
+
+### File: `src/training/retrain_pipeline.py`
+
+**Entry point:** `run_retraining(sim_day)` → `RetrainingPipeline.retrain()`
+
+### 12.1 Should retrain check
+1. `should_retrain()` → checks:
+   - Was a retrain_trigger alert fired? → yes
+   - Has it been ≥14 days since last model version? → yes (scheduled)
+   - Is there enough data (≥100 interactions)? → prerequisite
+2. Returns `(should: bool, reason: str)`
+
+### 12.2 Data preparation (`_prepare_data()`)
+1. Query all interactions with `sim_day > 0` from DB
+2. Query all products and users from DB
+3. Build product features (24-dim): `_build_product_features(product)`
+   - Category one-hot (6) + price (1) + rating (1) + review_count (1) + is_prescription (1) + padding (14)
+4. Build user features (32-dim): `_build_user_features_from_interactions(user)`
+   - Persona-based defaults with padding
+5. Create positive pairs: all purchases + high-rated interactions (≥4.0)
+6. Split 80/20 by order (temporal)
+7. Return `PairDataset(train_pairs)`, `PairDataset(val_pairs)`, metadata
+
+### 12.3 Model training (`_train_model()`)
+1. Initialize `TwoTowerNet(user_dim=32, item_dim=24, embedding_dim=64, hidden_dims=[128, 64])`
+2. Adam optimizer (lr=0.001), ReduceLROnPlateau scheduler (patience=5)
+3. Training loop (30 epochs):
+   - `model.train()` → forward pass → `model.compute_loss(user_emb, item_emb)` → backward
+   - `model.eval()` → validation loss
+   - Log train_loss and val_loss per epoch to MLflow
+   - Early stopping (patience=10)
+4. Returns trained model + training history
+
+### 12.4 Evaluation (`_evaluate_model()`)
+1. Compute product embeddings for entire catalog
+2. For validation users: get model top-10, check against actual purchases
+3. Metrics: eval_hit_rate_10, eval_ndcg_10, eval_coverage
+
+### 12.5 Artifact saving and registration
+1. `torch.save(model.state_dict(), "artifacts/model.pt")` → local save
+2. Try `mlflow.log_artifact(model_path)` → remote (graceful failure if FS read-only)
+3. Generate new version string: `v1.0.{N+1}`
+4. Insert `ModelVersion` record in DB (stage="staging", metrics, mlflow_run_id)
+5. Return `{version, val_loss, hit_rate_10, ndcg_10, mlflow_run_id}`
+
+**Where it runs:** Called by orchestrator when drift or schedule triggers it.
+
+---
+
+## 13) Database Schema
+
+### File: `src/database/models.py`
+
+**Tables (SQLAlchemy ORM):**
+
+| Table | Key Columns | Purpose |
+|-------|-------------|---------|
+| `products` | id, name, category, price, avg_rating | Product catalog |
+| `users` | user_id, name, persona, feature_vector | User profiles |
+| `interactions` | user_id, product_id, interaction_type, sim_day, order_id | All events |
+| `model_versions` | version, stage, val_loss, hit_rate_10, mlflow_run_id | Model registry |
+| `metric_logs` | sim_day, metric_name, metric_value | Daily performance metrics |
+| `drift_logs` | sim_day, drift_type, drift_score, is_drifted | Drift detection results |
+| `alert_logs` | sim_day, alert_type, severity, message, email_sent | Alert history |
+| `shadow_scores` | sim_day, user_id, champion_hit, challenger_hit | A/B model comparison |
+
+**Indexes:** ix_interactions_sim_day, ix_interactions_user_ts, ix_metrics_day_name, ix_drift_day, ix_shadow_day
+
+---
+
+## 14) Architectural Components (Scaffolded, Not Active)
 
 The following components exist in code for future extensibility but are **not currently wired** into the production flow:
 
@@ -412,12 +650,47 @@ The following components exist in code for future extensibility but are **not cu
 | Feast feature store | `src/feature_store/` | Feature serving consistency |
 | LightGBM ranker | `src/models/ranker.py`, `src/training/train_ranker.py` | Re-ranking stage after retrieval |
 | Prometheus metrics | `src/monitoring/metrics.py` | Request/latency instrumentation |
-| Drift detection | `src/monitoring/drift_detector.py` | Model/data quality monitoring |
+| Legacy drift detector | `src/monitoring/drift_detector.py` | Original drift scaffold |
 | A/B testing | `src/experimentation/ab_testing.py` | Experiment management |
 | BentoML serving | `src/serving/bentoml_service.py` | Alternative serving platform |
 | CI/CD workflows | `.github/workflows/` | Automated pipeline |
 
 These can be activated as the system scales to handle real data, larger catalogs, and production traffic patterns.
+
+---
+
+## 15) System Architecture Diagram
+
+```
+┌─────────────────────────────────────────────────────────────────────────┐
+│                     Azure Container Apps (farmavida-env)                  │
+├─────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  ┌─────────────────┐    ┌──────────────────┐    ┌──────────────────┐   │
+│  │  farmavida-api  │    │ farmavida-mlflow │    │ farmavida-grafana│   │
+│  │  (external:8000)│    │ (external:5000)  │    │ (external:3000)  │   │
+│  │                 │    │                  │    │                  │   │
+│  │  FastAPI +      │    │  MLflow Server   │    │  Grafana 11.1    │   │
+│  │  Two-Tower Model│    │  SQLite backend  │    │  9 ML panels     │   │
+│  │  Co-purchase    │    │  2 experiments   │    │  PostgreSQL DS   │   │
+│  │  Frontend SPA   │    │                  │    │                  │   │
+│  └─────────────────┘    └──────────────────┘    └──────────────────┘   │
+│                                                                          │
+│  ┌──────────────────────────────────────────┐                           │
+│  │       farmavida-orchestrator             │                           │
+│  │       (no ingress — background worker)    │                           │
+│  │                                           │                           │
+│  │   Every 15 min (= 1 simulated day):      │                           │
+│  │   1. Simulate interactions                │                           │
+│  │   2. Compute metrics + drift              │──── logs to ──── MLflow  │
+│  │   3. Alert if thresholds breached         │                           │
+│  │   4. Retrain if drift detected            │                           │
+│  │                                           │                           │
+│  │   SQLite: interactions, metrics, alerts   │                           │
+│  └──────────────────────────────────────────┘                           │
+│                                                                          │
+└─────────────────────────────────────────────────────────────────────────┘
+```
 
 ---
 

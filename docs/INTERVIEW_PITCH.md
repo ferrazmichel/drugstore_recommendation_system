@@ -8,15 +8,17 @@
 
 > **"Me fale sobre um projeto relevante que você desenvolveu."**
 
-Desenvolvi um **sistema de recomendação de produtos para um e-commerce de farmácia**, end-to-end — do feature engineering até o deploy em produção com monitoramento.
+Desenvolvi um **sistema de recomendação de produtos para um e-commerce de farmácia**, end-to-end — do feature engineering até o deploy em produção na Azure com monitoramento contínuo de ML.
 
-A arquitetura segue o **padrão de duas etapas** usado por empresas como YouTube e Amazon. Na primeira etapa, um modelo **Two-Tower** em PyTorch gera embeddings de usuários e produtos no mesmo espaço vetorial. Usando um índice FAISS, consigo recuperar os 100 produtos mais relevantes entre milhões em menos de 5 milissegundos.
+A arquitetura segue o **padrão de duas etapas** usado por empresas como YouTube e Amazon. Na primeira etapa, um modelo **Two-Tower** em PyTorch gera embeddings de usuários e produtos no mesmo espaço vetorial de 64 dimensões. Usando um índice FAISS, consigo recuperar os candidatos mais relevantes em menos de 5 milissegundos.
 
-Na segunda etapa, um modelo **LightGBM com LambdaMART** faz o re-ranking desses candidatos usando features mais ricas — afinidade de categoria, sensibilidade a preço, score de reposição, sazonalidade, e sinais de negócio como margem e estoque.
+O serving em produção é via **FastAPI** com um frontend SPA embutido, rodando em **Azure Container Apps**. O modelo atende recomendações personalizadas, complementares (co-purchase matrix) e de reposição.
 
-As features são servidas de forma consistente entre treino e inferência usando **Feast** como Feature Store, evitando training-serving skew. O tracking de experimentos é feito com **MLflow**, e o serving é via **FastAPI** com uma alternativa em **BentoML** que faz adaptive batching para otimizar uso de GPU.
+O diferencial principal do projeto é o **sistema MLOps completo rodando em produção**. Um orquestrador em loop contínuo simula interações de e-commerce com cenários de drift realistas (sazonalidade, novas tendências), calcula métricas de recomendação (hit_rate@10, NDCG, coverage, diversity), executa **4 detectores de drift** (chi-quadrado para categorias, PSI para predições, KS-test para ratings, monitoramento de conceito) e dispara **retraining automático** quando drift é detectado.
 
-Para garantir qualidade em produção, implementei **monitoramento com Prometheus** — latência P99, throughput, drift de features — com alertas configurados. O sistema tem **CI/CD com GitHub Actions** incluindo canary deployment e quality gate no retraining automático. Também implementei um módulo de **A/B testing** com Thompson Sampling para experimentos de modelos, e **testes de carga com Locust** com validação de SLA.
+O tracking de experimentos usa **MLflow** em servidor remoto na Azure com dois experiments separados (monitoramento diário e retraining). A visualização é feita com **Grafana** com 9 painéis de ML mostrando métricas em tempo real. O versionamento de modelos é automático — já foram criadas versões v1.0.1 e v1.0.2 automaticamente pelo pipeline.
+
+Toda a stack roda em **5 Container Apps na Azure**: API (external), MLflow (external), Grafana (external), PostgreSQL (internal) e Orchestrator (background worker sem ingress). A infra usa ACR para imagens Docker e o deploy é feito via Azure CLI.
 
 Um diferencial do domínio de farmácia é o **score de reposição**: o sistema prevê quando o cliente vai precisar recomprar um produto baseado no ciclo de compras dele, e proativamente sugere a recompra no momento certo.
 
@@ -26,15 +28,17 @@ Um diferencial do domínio de farmácia é o **score de reposição**: o sistema
 
 > **"Tell me about a relevant project you've built."**
 
-I built an **end-to-end product recommendation system for a drugstore e-commerce**, covering everything from feature engineering to production deployment with full observability.
+I built an **end-to-end product recommendation system for a drugstore e-commerce**, covering everything from feature engineering to production deployment on Azure with continuous ML monitoring.
 
-The architecture follows the **two-stage retrieval-ranking pattern** used by YouTube and Amazon. In the first stage, a **Two-Tower neural network** in PyTorch maps users and products into a shared embedding space. Using a FAISS ANN index, I retrieve the top 100 candidates from millions of products in under 5 milliseconds.
+The architecture follows the **two-stage retrieval-ranking pattern** used by YouTube and Amazon. In the first stage, a **Two-Tower neural network** in PyTorch maps users and products into a shared 64-dimensional embedding space. Using a FAISS ANN index, I retrieve the most relevant candidates in under 5 milliseconds.
 
-In the second stage, a **LightGBM LambdaMART ranker** re-scores those candidates with richer features — category affinity, price sensitivity, replenishment score, seasonality, and business signals like margin and stock level.
+Production serving uses **FastAPI** with an embedded SPA frontend, running on **Azure Container Apps**. The model serves personalized recommendations, complementary products (co-purchase matrix), and replenishment suggestions.
 
-Features are served consistently between training and inference using **Feast** as a Feature Store, which prevents training-serving skew. Experiment tracking uses **MLflow**, and serving is through **FastAPI** with an alternative **BentoML** setup that does adaptive batching for GPU efficiency.
+The main differentiator is the **complete MLOps system running in production**. A continuous orchestrator loop simulates realistic e-commerce interactions with drift scenarios (seasonality, trending categories, new user cohorts), computes recommendation metrics (hit_rate@10, NDCG, coverage, diversity), runs **4 drift detectors** (chi-squared for categories, PSI for predictions, KS-test for ratings, concept drift monitoring), and triggers **automatic retraining** when drift is detected.
 
-For production reliability, I implemented **Prometheus observability** — P99 latency, throughput, feature drift detection — with alerting rules. The system has **CI/CD with GitHub Actions** including canary deployment and a quality gate that only promotes retrained models if metrics improve. I also built an **A/B testing module** with Thompson Sampling for dynamic experiment allocation, and **Locust load tests** with SLA validation.
+Experiment tracking uses a remote **MLflow** server on Azure with two separate experiments (daily monitoring and retraining). Visualization is done with **Grafana** showing 9 ML panels with real-time metrics. Model versioning is automatic — versions v1.0.1 and v1.0.2 were created automatically by the pipeline when drift was detected.
+
+The full stack runs on **5 Azure Container Apps**: API (external), MLflow (external), Grafana (external), PostgreSQL (internal), and Orchestrator (background worker, no ingress). Infrastructure uses ACR for Docker images and deploys via Azure CLI.
 
 A drugstore-specific highlight is the **replenishment score**: the system predicts when a customer needs to re-buy a product based on their purchase cycle and proactively suggests it at the right time.
 
@@ -49,7 +53,7 @@ A drugstore-specific highlight is the **replenishment score**: the system predic
 > "Users with no interaction history fall back to popularity-based recommendations. The system detects cold-start by checking the feature store — if no features exist for that user_id, it serves the trending products. As the user interacts, features get pushed via Feast's push source, and they gradually get personalized results."
 
 ### If they ask "How do you know the model is working in production?"
-> "Three layers: First, Prometheus tracks latency, throughput, and error rates with alerts for SLA violations. Second, drift detection using KS-tests on feature distributions — if input distributions shift, I get alerted before model quality degrades. Third, A/B testing with statistical rigor — every model change goes through an experiment with proper significance testing before full rollout."
+> "Three layers: First, the orchestrator computes recommendation quality metrics every 15 minutes — hit_rate@10, NDCG, coverage, diversity. Second, four statistical drift detectors run in parallel — chi-squared on category distributions, PSI on prediction scores, KS-test on ratings, and concept drift on conversion rates. When 2+ detectors fire simultaneously, the system automatically triggers retraining. Third, all metrics are logged to MLflow and visualized in Grafana dashboards in real-time, so I can see trends before they become critical."
 
 ### If they ask "What would you improve?"
-> "Three things: First, I'd add a streaming feature pipeline with Kafka for real-time feature updates instead of batch. Second, I'd implement a Triton Inference Server setup for multi-model serving with GPU sharing. Third, I'd add a contextual bandit layer that personalizes not just what to recommend but how to present it — carousel order, card layout, timing."
+> "Three things: First, I'd add a streaming feature pipeline with Kafka for real-time feature updates instead of batch simulation. Second, I'd implement the LightGBM re-ranking stage that's already scaffolded — it would improve NDCG significantly by using cross-features. Third, I'd add a proper CI/CD pipeline with canary deployment and the A/B testing module (also scaffolded) for safe model rollouts with statistical rigor."
