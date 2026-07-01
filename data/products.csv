@@ -1,0 +1,68 @@
+id,name,category,subcategory,price,is_prescription,brand,margin_tier,seasonal,product_index,popularity_score,avg_rating,review_count,in_stock
+med_001,Dipirona 500mg 20cp,medications,pain_relief,8.9,False,Medley,2,none,0,0.75,3.5,150,True
+med_002,Ibuprofeno 400mg 20cp,medications,pain_relief,12.5,False,EMS,2,none,1,0.47,3.7,62,True
+med_003,Amoxicilina 500mg 21cp,medications,antibiotics,28.9,True,Medley,3,none,2,0.77,4.8,54,True
+med_004,Loratadina 10mg 12cp,medications,allergy,15.9,False,EMS,2,spring,3,0.71,3.5,57,True
+med_005,Omeprazol 20mg 28cp,medications,digestive,22.5,False,Medley,2,none,4,0.45,4.3,23,True
+med_006,Paracetamol 750mg 20cp,medications,pain_relief,6.9,False,Genérico,1,none,5,0.69,4.6,369,True
+med_007,Dorflex 36cp,medications,pain_relief,18.9,False,Sanofi,3,none,6,0.68,3.8,311,True
+med_008,Rivotril 2mg 30cp,medications,psychiatric,45.0,True,Roche,3,none,7,0.49,4.8,398,True
+med_009,Antigripal Resfenol 20cp,medications,cold_flu,14.9,False,Kley Hertz,2,winter,8,0.86,4.5,184,True
+med_010,Buscopan Composto 20cp,medications,digestive,19.9,False,Boehringer,3,none,9,0.49,3.8,400,True
+med_011,Neosaldina 30cp,medications,pain_relief,21.5,False,Takeda,3,none,10,0.54,3.6,59,True
+med_012,Allegra 120mg 10cp,medications,allergy,42.9,False,Sanofi,3,spring,11,0.55,4.0,145,True
+med_013,Benegrip Multi 20cp,medications,cold_flu,16.9,False,Hypera,2,winter,12,0.86,4.6,284,True
+bty_001,Protetor Solar FPS50 200ml,beauty,suncare,59.9,False,La Roche-Posay,3,summer,13,0.39,4.9,50,True
+bty_002,Hidratante Facial Antirrugas 50ml,beauty,skincare,89.9,False,Vichy,3,none,14,0.69,4.7,326,True
+bty_003,Sérum Vitamina C 30ml,beauty,skincare,79.9,False,La Roche-Posay,3,none,15,0.92,4.0,108,True
+bty_004,Água Micelar 400ml,beauty,cleansing,45.9,False,Bioderma,3,none,16,0.79,3.6,126,True
+bty_005,Máscara de Cílios Volume,beauty,makeup,65.9,False,Maybelline,3,none,17,0.84,5.0,447,True
+bty_006,Base Líquida FPS15,beauty,makeup,49.9,False,L'Oréal,3,none,18,0.46,3.7,152,True
+bty_007,Creme Anti-Idade Noturno 50ml,beauty,skincare,120.0,False,Vichy,3,none,19,0.62,4.8,93,True
+bty_008,Sabonete Facial Pele Oleosa 150g,beauty,cleansing,35.9,False,Neutrogena,2,none,20,0.56,3.8,146,True
+bty_009,Protetor Labial FPS30,beauty,suncare,22.9,False,Nivea,2,summer,21,0.79,4.5,46,True
+bty_010,Esfoliante Facial 100ml,beauty,skincare,38.9,False,Neutrogena,2,none,22,0.73,3.8,383,True
+bty_011,Tônico Facial Calmante 200ml,beauty,skincare,52.9,False,La Roche-Posay,3,none,23,0.47,4.2,148,True
+bty_012,Batom Matte Longa Duração,beauty,makeup,34.9,False,Maybelline,3,none,24,0.99,4.5,295,True
+bty_013,Removedor de Maquiagem 200ml,beauty,cleansing,29.9,False,Nivea,2,none,25,0.45,4.0,403,True
+hyg_001,Shampoo Anticaspa 400ml,hygiene,hair,28.9,False,Head&Shoulders,2,none,26,0.84,3.8,26,True
+hyg_002,Condicionador Hidratação 400ml,hygiene,hair,24.9,False,Pantene,2,none,27,0.86,4.1,43,True
+hyg_003,Desodorante Roll-On 50ml,hygiene,deodorant,15.9,False,Dove,2,summer,28,0.45,4.9,458,True
+hyg_004,Creme Dental Sensibilidade 90g,hygiene,oral,18.9,False,Sensodyne,2,none,29,0.8,3.8,265,True
+hyg_005,Enxaguante Bucal 500ml,hygiene,oral,22.5,False,Listerine,2,none,30,0.58,4.9,244,True
+hyg_006,Sabonete Líquido Antibacteriano 250ml,hygiene,body,12.9,False,Protex,2,none,31,0.4,3.7,391,True
+hyg_007,Fio Dental 100m,hygiene,oral,14.9,False,Oral-B,2,none,32,0.69,3.9,309,True
+hyg_008,Hidratante Corporal 400ml,hygiene,body,32.9,False,Nivea,2,winter,33,0.6,4.4,195,True
+hyg_009,Shampoo Cabelos Oleosos 400ml,hygiene,hair,26.9,False,TRESemmé,2,none,34,0.45,5.0,270,True
+hyg_010,Máscara Capilar Reparação 300g,hygiene,hair,35.9,False,Pantene,2,none,35,0.65,4.6,450,True
+hyg_011,Desodorante Aerosol 150ml,hygiene,deodorant,18.9,False,Rexona,2,summer,36,0.38,4.4,415,True
+hyg_012,Sabonete em Barra Pack 6un,hygiene,body,16.9,False,Dove,1,none,37,0.78,4.4,207,True
+sup_001,Vitamina D3 2000UI 60cp,supplements,vitamins,35.9,False,Addera,3,winter,38,0.57,5.0,280,True
+sup_002,Ômega 3 1000mg 60cp,supplements,essential_fatty,49.9,False,Vitafor,3,none,39,0.48,4.3,492,True
+sup_003,Whey Protein Isolado 900g,supplements,protein,159.9,False,Growth,3,none,40,0.31,4.6,359,True
+sup_004,Creatina Monohidratada 300g,supplements,performance,89.9,False,Integral Médica,3,none,41,0.92,4.6,403,True
+sup_005,Multivitamínico A-Z 60cp,supplements,vitamins,42.9,False,Centrum,3,none,42,0.75,3.7,232,True
+sup_006,Colágeno Hidrolisado 300g,supplements,collagen,65.9,False,Sanavita,3,none,43,0.41,3.5,379,True
+sup_007,Vitamina C 1000mg 30cp,supplements,vitamins,18.9,False,Cebion,2,winter,44,0.91,3.9,266,True
+sup_008,Melatonina 3mg 60cp,supplements,sleep,55.9,False,Vitafor,3,none,45,0.83,4.3,64,True
+sup_009,Probiótico 30cp,supplements,gut_health,72.9,False,Floratil,3,none,46,0.91,3.9,337,True
+sup_010,BCAA 2400mg 100cp,supplements,performance,45.9,False,Growth,3,none,47,0.66,3.8,201,True
+sup_011,Vitamina B12 1000mcg 30cp,supplements,vitamins,29.9,False,Addera,3,none,48,0.83,4.3,408,True
+sup_012,Magnésio Quelato 60cp,supplements,minerals,38.9,False,Vitafor,3,none,49,0.95,4.9,316,True
+sup_013,Glutamina 300g,supplements,performance,79.9,False,Integral Médica,3,none,50,0.53,3.5,485,True
+bby_001,Fralda Premium RN 36un,baby,diapers,39.9,False,Pampers,2,none,51,0.55,5.0,423,True
+bby_002,Pomada para Assaduras 120g,baby,skincare,32.9,False,Hipoglós,2,none,52,0.52,3.6,459,True
+bby_003,Shampoo Baby 400ml,baby,bath,22.9,False,Johnson's,2,none,53,0.7,3.6,384,True
+bby_004,Lenço Umedecido 96un,baby,cleaning,18.9,False,Pampers,2,none,54,0.64,3.6,399,True
+bby_005,Fórmula Infantil 800g,baby,nutrition,65.9,False,Nestlé,2,none,55,0.67,3.7,347,True
+bby_006,Vitamina D Infantil Gotas 10ml,baby,vitamins,28.9,False,Addera,3,none,56,0.63,4.3,145,True
+bby_007,Termômetro Digital Infantil,baby,health,42.9,False,G-Tech,2,none,57,0.67,4.4,118,True
+bby_008,Chupeta Ortodôntica 6-12m,baby,accessories,25.9,False,MAM,2,none,58,0.95,4.6,363,True
+wel_001,Preservativo Pack 12un,wellness,sexual_health,22.9,False,Jontex,2,none,59,0.44,4.0,353,True
+wel_002,Teste de Gravidez,wellness,diagnostics,15.9,False,Confirme,2,none,60,0.75,4.2,274,True
+wel_003,Medidor de Pressão Digital,wellness,devices,129.9,False,Omron,3,none,61,0.62,3.9,42,True
+wel_004,Termômetro Infravermelho,wellness,devices,89.9,False,G-Tech,3,none,62,0.54,4.4,127,True
+wel_005,Álcool em Gel 500ml,wellness,hygiene,12.9,False,Rexona,1,none,63,0.71,3.5,372,True
+wel_006,Máscara Descartável 50un,wellness,protection,19.9,False,3M,1,none,64,0.74,3.8,473,True
+wel_007,Curativo Adesivo 40un,wellness,first_aid,14.9,False,Band-Aid,2,none,65,0.32,4.0,273,True
+wel_008,Repelente Spray 200ml,wellness,protection,32.9,False,OFF!,2,summer,66,0.47,4.5,119,True

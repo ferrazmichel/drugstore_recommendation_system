@@ -1,0 +1,13 @@
+.git
+.github
+__pycache__
+*.pyc
+.env
+mlruns
+.venv
+venv
+node_modules
+docs
+tests
+monitoring
+*.md

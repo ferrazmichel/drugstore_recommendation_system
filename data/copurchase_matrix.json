@@ -1,0 +1,5546 @@
+{
+  "bby_007": [
+    {
+      "product_id": "med_004",
+      "score": 0.0465,
+      "co_count": 2
+    },
+    {
+      "product_id": "bby_008",
+      "score": 0.0455,
+      "co_count": 2
+    },
+    {
+      "product_id": "wel_001",
+      "score": 0.0455,
+      "co_count": 2
+    },
+    {
+      "product_id": "bty_006",
+      "score": 0.04,
+      "co_count": 2
+    },
+    {
+      "product_id": "hyg_008",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_002",
+      "score": 0.0256,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_011",
+      "score": 0.0256,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_005",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_010",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_008",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_007",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_008",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_006",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_008",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_007",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_005",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_002",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_012",
+      "score": 0.0222,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_012",
+      "score": 0.0213,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_012",
+      "score": 0.0204,
+      "co_count": 1
+    }
+  ],
+  "bty_005": [
+    {
+      "product_id": "bty_006",
+      "score": 0.2041,
+      "co_count": 10
+    },
+    {
+      "product_id": "bty_012",
+      "score": 0.1481,
+      "co_count": 8
+    },
+    {
+      "product_id": "wel_008",
+      "score": 0.0435,
+      "co_count": 2
+    },
+    {
+      "product_id": "bby_005",
+      "score": 0.0308,
+      "co_count": 2
+    },
+    {
+      "product_id": "bty_004",
+      "score": 0.0303,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_007",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_007",
+      "score": 0.0222,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_011",
+      "score": 0.0217,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_005",
+      "score": 0.0213,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_005",
+      "score": 0.0213,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_010",
+      "score": 0.0213,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_006",
+      "score": 0.0204,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_011",
+      "score": 0.0204,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_005",
+      "score": 0.0196,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_008",
+      "score": 0.0192,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_006",
+      "score": 0.0192,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_002",
+      "score": 0.0189,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_013",
+      "score": 0.0189,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_001",
+      "score": 0.0179,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.0172,
+      "co_count": 1
+    }
+  ],
+  "sup_005": [
+    {
+      "product_id": "sup_001",
+      "score": 0.2424,
+      "co_count": 8
+    },
+    {
+      "product_id": "sup_004",
+      "score": 0.04,
+      "co_count": 2
+    },
+    {
+      "product_id": "bty_010",
+      "score": 0.0345,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_008",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_011",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_003",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_001",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_006",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_009",
+      "score": 0.0217,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_005",
+      "score": 0.0213,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_010",
+      "score": 0.0182,
+      "co_count": 1
+    }
+  ],
+  "med_005": [
+    {
+      "product_id": "med_010",
+      "score": 0.32,
+      "co_count": 8
+    },
+    {
+      "product_id": "bty_010",
+      "score": 0.0345,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_009",
+      "score": 0.0345,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_011",
+      "score": 0.0323,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_002",
+      "score": 0.0303,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_008",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_009",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_012",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_005",
+      "score": 0.0213,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_004",
+      "score": 0.0185,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_003",
+      "score": 0.0147,
+      "co_count": 1
+    }
+  ],
+  "bty_004": [
+    {
+      "product_id": "bty_013",
+      "score": 0.2093,
+      "co_count": 9
+    },
+    {
+      "product_id": "bty_008",
+      "score": 0.1957,
+      "co_count": 9
+    },
+    {
+      "product_id": "hyg_001",
+      "score": 0.0323,
+      "co_count": 2
+    },
+    {
+      "product_id": "bty_005",
+      "score": 0.0303,
+      "co_count": 2
+    },
+    {
+      "product_id": "bby_005",
+      "score": 0.0299,
+      "co_count": 2
+    },
+    {
+      "product_id": "sup_010",
+      "score": 0.027,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_007",
+      "score": 0.0222,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_008",
+      "score": 0.0217,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_011",
+      "score": 0.0208,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_002",
+      "score": 0.0208,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_008",
+      "score": 0.0204,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_009",
+      "score": 0.0204,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_003",
+      "score": 0.0196,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_011",
+      "score": 0.0196,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_007",
+      "score": 0.0189,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_009",
+      "score": 0.0185,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_002",
+      "score": 0.0182,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_003",
+      "score": 0.0179,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_002",
+      "score": 0.0179,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_009",
+      "score": 0.0175,
+      "co_count": 1
+    }
+  ],
+  "hyg_008": [
+    {
+      "product_id": "hyg_005",
+      "score": 0.0408,
+      "co_count": 2
+    },
+    {
+      "product_id": "wel_007",
+      "score": 0.0385,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_010",
+      "score": 0.0385,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_006",
+      "score": 0.0357,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_002",
+      "score": 0.0333,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_008",
+      "score": 0.0323,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_012",
+      "score": 0.0303,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_003",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_001",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_002",
+      "score": 0.0256,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_009",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_004",
+      "score": 0.0217,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_004",
+      "score": 0.0196,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_001",
+      "score": 0.0152,
+      "co_count": 1
+    }
+  ],
+  "bty_001": [
+    {
+      "product_id": "bty_009",
+      "score": 0.3056,
+      "co_count": 11
+    },
+    {
+      "product_id": "bty_008",
+      "score": 0.0476,
+      "co_count": 2
+    },
+    {
+      "product_id": "bby_005",
+      "score": 0.0357,
+      "co_count": 2
+    },
+    {
+      "product_id": "sup_007",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_010",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_005",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_012",
+      "score": 0.0222,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_002",
+      "score": 0.0222,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_005",
+      "score": 0.0161,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_010",
+      "score": 0.0156,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_002",
+      "score": 0.0152,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_004",
+      "score": 0.0141,
+      "co_count": 1
+    }
+  ],
+  "bby_004": [
+    {
+      "product_id": "bby_001",
+      "score": 0.1839,
+      "co_count": 16
+    },
+    {
+      "product_id": "bby_002",
+      "score": 0.1375,
+      "co_count": 11
+    },
+    {
+      "product_id": "bby_003",
+      "score": 0.1029,
+      "co_count": 7
+    },
+    {
+      "product_id": "wel_001",
+      "score": 0.0303,
+      "co_count": 2
+    },
+    {
+      "product_id": "hyg_003",
+      "score": 0.0286,
+      "co_count": 2
+    },
+    {
+      "product_id": "wel_008",
+      "score": 0.0161,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_009",
+      "score": 0.0161,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_006",
+      "score": 0.0156,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_002",
+      "score": 0.0152,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_005",
+      "score": 0.0152,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_008",
+      "score": 0.0149,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_006",
+      "score": 0.0149,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_001",
+      "score": 0.0141,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_012",
+      "score": 0.0141,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.0137,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_006",
+      "score": 0.0137,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_007",
+      "score": 0.0133,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_010",
+      "score": 0.0127,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_005",
+      "score": 0.0123,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_005",
+      "score": 0.0116,
+      "co_count": 1
+    }
+  ],
+  "hyg_012": [
+    {
+      "product_id": "hyg_006",
+      "score": 0.2051,
+      "co_count": 8
+    },
+    {
+      "product_id": "hyg_011",
+      "score": 0.0513,
+      "co_count": 2
+    },
+    {
+      "product_id": "sup_010",
+      "score": 0.0339,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_011",
+      "score": 0.0303,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_004",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_008",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_011",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_008",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_005",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_013",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_001",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_012",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.0222,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_006",
+      "score": 0.0222,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_009",
+      "score": 0.0196,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_010",
+      "score": 0.0196,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_005",
+      "score": 0.0189,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_003",
+      "score": 0.0137,
+      "co_count": 1
+    }
+  ],
+  "hyg_009": [
+    {
+      "product_id": "hyg_010",
+      "score": 0.2549,
+      "co_count": 13
+    },
+    {
+      "product_id": "hyg_006",
+      "score": 0.0351,
+      "co_count": 2
+    },
+    {
+      "product_id": "hyg_008",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_010",
+      "score": 0.0217,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_005",
+      "score": 0.0217,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_009",
+      "score": 0.0217,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_006",
+      "score": 0.0208,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_005",
+      "score": 0.02,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_002",
+      "score": 0.02,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_012",
+      "score": 0.0196,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_008",
+      "score": 0.0196,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_013",
+      "score": 0.0192,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_011",
+      "score": 0.0192,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_002",
+      "score": 0.0189,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_009",
+      "score": 0.0185,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_006",
+      "score": 0.0175,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_006",
+      "score": 0.0175,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_005",
+      "score": 0.0143,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_004",
+      "score": 0.0141,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_002",
+      "score": 0.0135,
+      "co_count": 1
+    }
+  ],
+  "bty_009": [
+    {
+      "product_id": "bty_001",
+      "score": 0.3056,
+      "co_count": 11
+    },
+    {
+      "product_id": "sup_004",
+      "score": 0.0526,
+      "co_count": 3
+    },
+    {
+      "product_id": "sup_012",
+      "score": 0.0465,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_011",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_005",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_002",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_013",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_002",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_001",
+      "score": 0.0217,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_001",
+      "score": 0.0208,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_006",
+      "score": 0.0208,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_009",
+      "score": 0.0185,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_010",
+      "score": 0.0185,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_004",
+      "score": 0.0175,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_010",
+      "score": 0.0159,
+      "co_count": 1
+    }
+  ],
+  "sup_010": [
+    {
+      "product_id": "sup_004",
+      "score": 0.1642,
+      "co_count": 11
+    },
+    {
+      "product_id": "sup_003",
+      "score": 0.1585,
+      "co_count": 13
+    },
+    {
+      "product_id": "hyg_012",
+      "score": 0.0339,
+      "co_count": 2
+    },
+    {
+      "product_id": "hyg_011",
+      "score": 0.0333,
+      "co_count": 2
+    },
+    {
+      "product_id": "sup_001",
+      "score": 0.0308,
+      "co_count": 2
+    },
+    {
+      "product_id": "bty_004",
+      "score": 0.027,
+      "co_count": 2
+    },
+    {
+      "product_id": "sup_007",
+      "score": 0.0189,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_002",
+      "score": 0.0185,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_005",
+      "score": 0.0182,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_008",
+      "score": 0.0179,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_011",
+      "score": 0.0175,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_006",
+      "score": 0.0175,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_007",
+      "score": 0.0169,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_006",
+      "score": 0.0167,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_001",
+      "score": 0.0167,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_013",
+      "score": 0.0164,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_009",
+      "score": 0.0159,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_001",
+      "score": 0.0156,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_001",
+      "score": 0.0156,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_003",
+      "score": 0.0156,
+      "co_count": 1
+    }
+  ],
+  "bty_008": [
+    {
+      "product_id": "bty_004",
+      "score": 0.1957,
+      "co_count": 9
+    },
+    {
+      "product_id": "bty_010",
+      "score": 0.0606,
+      "co_count": 2
+    },
+    {
+      "product_id": "bty_011",
+      "score": 0.0571,
+      "co_count": 2
+    },
+    {
+      "product_id": "bty_001",
+      "score": 0.0476,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_005",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_005",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_008",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_005",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_009",
+      "score": 0.0256,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_003",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_012",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_005",
+      "score": 0.0192,
+      "co_count": 1
+    }
+  ],
+  "hyg_001": [
+    {
+      "product_id": "hyg_002",
+      "score": 0.4167,
+      "co_count": 15
+    },
+    {
+      "product_id": "wel_008",
+      "score": 0.0476,
+      "co_count": 2
+    },
+    {
+      "product_id": "bby_003",
+      "score": 0.037,
+      "co_count": 2
+    },
+    {
+      "product_id": "hyg_007",
+      "score": 0.0364,
+      "co_count": 2
+    },
+    {
+      "product_id": "bty_004",
+      "score": 0.0323,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_007",
+      "score": 0.0256,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_002",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_009",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_004",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_011",
+      "score": 0.0222,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_008",
+      "score": 0.0217,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_007",
+      "score": 0.0213,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_008",
+      "score": 0.0208,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_012",
+      "score": 0.02,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_003",
+      "score": 0.0192,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_006",
+      "score": 0.0182,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_005",
+      "score": 0.0161,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_004",
+      "score": 0.0147,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_002",
+      "score": 0.0141,
+      "co_count": 1
+    }
+  ],
+  "hyg_004": [
+    {
+      "product_id": "hyg_005",
+      "score": 0.197,
+      "co_count": 13
+    },
+    {
+      "product_id": "hyg_007",
+      "score": 0.193,
+      "co_count": 11
+    },
+    {
+      "product_id": "sup_008",
+      "score": 0.037,
+      "co_count": 2
+    },
+    {
+      "product_id": "sup_003",
+      "score": 0.0217,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_007",
+      "score": 0.02,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_008",
+      "score": 0.0196,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_007",
+      "score": 0.0192,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_010",
+      "score": 0.0185,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_005",
+      "score": 0.0185,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_009",
+      "score": 0.0185,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_005",
+      "score": 0.0172,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_011",
+      "score": 0.0167,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_012",
+      "score": 0.0164,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_003",
+      "score": 0.0159,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.0154,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_001",
+      "score": 0.0147,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_012",
+      "score": 0.0147,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_009",
+      "score": 0.0141,
+      "co_count": 1
+    }
+  ],
+  "hyg_011": [
+    {
+      "product_id": "hyg_003",
+      "score": 0.2162,
+      "co_count": 8
+    },
+    {
+      "product_id": "hyg_012",
+      "score": 0.0513,
+      "co_count": 2
+    },
+    {
+      "product_id": "sup_010",
+      "score": 0.0333,
+      "co_count": 2
+    },
+    {
+      "product_id": "sup_005",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_008",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_003",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_002",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_006",
+      "score": 0.0217,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_003",
+      "score": 0.0213,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_006",
+      "score": 0.0213,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_009",
+      "score": 0.0192,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_005",
+      "score": 0.0169,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_004",
+      "score": 0.0167,
+      "co_count": 1
+    }
+  ],
+  "hyg_005": [
+    {
+      "product_id": "hyg_004",
+      "score": 0.197,
+      "co_count": 13
+    },
+    {
+      "product_id": "hyg_007",
+      "score": 0.1552,
+      "co_count": 9
+    },
+    {
+      "product_id": "hyg_008",
+      "score": 0.0408,
+      "co_count": 2
+    },
+    {
+      "product_id": "bty_010",
+      "score": 0.0385,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_013",
+      "score": 0.0328,
+      "co_count": 2
+    },
+    {
+      "product_id": "sup_007",
+      "score": 0.0196,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_007",
+      "score": 0.0189,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_007",
+      "score": 0.0175,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_011",
+      "score": 0.0169,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_001",
+      "score": 0.0161,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_001",
+      "score": 0.0161,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_003",
+      "score": 0.0161,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_001",
+      "score": 0.0156,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_002",
+      "score": 0.0152,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_010",
+      "score": 0.0143,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_009",
+      "score": 0.0143,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_010",
+      "score": 0.0127,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_004",
+      "score": 0.0116,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_001",
+      "score": 0.0108,
+      "co_count": 1
+    }
+  ],
+  "wel_005": [
+    {
+      "product_id": "bty_010",
+      "score": 0.0303,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_009",
+      "score": 0.0303,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_006",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_003",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_006",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_008",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_012",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_006",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_001",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_008",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_009",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_012",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_001",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_012",
+      "score": 0.0213,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_009",
+      "score": 0.02,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_005",
+      "score": 0.0196,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_004",
+      "score": 0.0172,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_002",
+      "score": 0.0164,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_004",
+      "score": 0.0152,
+      "co_count": 1
+    }
+  ],
+  "bty_010": [
+    {
+      "product_id": "sup_008",
+      "score": 0.069,
+      "co_count": 2
+    },
+    {
+      "product_id": "bty_008",
+      "score": 0.0606,
+      "co_count": 2
+    },
+    {
+      "product_id": "hyg_008",
+      "score": 0.0385,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_005",
+      "score": 0.0385,
+      "co_count": 2
+    },
+    {
+      "product_id": "sup_007",
+      "score": 0.037,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_005",
+      "score": 0.0345,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_005",
+      "score": 0.0345,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_011",
+      "score": 0.0323,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_005",
+      "score": 0.0303,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_009",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_006",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_001",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_012",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_001",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_006",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_009",
+      "score": 0.0217,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_005",
+      "score": 0.0213,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_004",
+      "score": 0.0185,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_002",
+      "score": 0.0175,
+      "co_count": 1
+    }
+  ],
+  "bty_002": [
+    {
+      "product_id": "bty_003",
+      "score": 0.3438,
+      "co_count": 11
+    },
+    {
+      "product_id": "sup_013",
+      "score": 0.0769,
+      "co_count": 3
+    },
+    {
+      "product_id": "med_003",
+      "score": 0.0357,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_008",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_011",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_008",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_007",
+      "score": 0.0256,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_008",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_012",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_003",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_012",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_013",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_006",
+      "score": 0.0217,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_010",
+      "score": 0.0192,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_005",
+      "score": 0.0189,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_004",
+      "score": 0.0182,
+      "co_count": 1
+    }
+  ],
+  "hyg_003": [
+    {
+      "product_id": "hyg_011",
+      "score": 0.2162,
+      "co_count": 8
+    },
+    {
+      "product_id": "bby_006",
+      "score": 0.0417,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_003",
+      "score": 0.0323,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_007",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_008",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_004",
+      "score": 0.0286,
+      "co_count": 2
+    },
+    {
+      "product_id": "wel_003",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_008",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_002",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_001",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_002",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_013",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_012",
+      "score": 0.0222,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_003",
+      "score": 0.0222,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.0204,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_001",
+      "score": 0.0192,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_010",
+      "score": 0.0182,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_005",
+      "score": 0.0175,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_005",
+      "score": 0.0161,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_004",
+      "score": 0.0159,
+      "co_count": 1
+    }
+  ],
+  "bby_002": [
+    {
+      "product_id": "bby_001",
+      "score": 0.1529,
+      "co_count": 13
+    },
+    {
+      "product_id": "bby_004",
+      "score": 0.1375,
+      "co_count": 11
+    },
+    {
+      "product_id": "wel_007",
+      "score": 0.0357,
+      "co_count": 2
+    },
+    {
+      "product_id": "bby_008",
+      "score": 0.0328,
+      "co_count": 2
+    },
+    {
+      "product_id": "bty_006",
+      "score": 0.0299,
+      "co_count": 2
+    },
+    {
+      "product_id": "bby_003",
+      "score": 0.0294,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_011",
+      "score": 0.0179,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_010",
+      "score": 0.0175,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_008",
+      "score": 0.0175,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_008",
+      "score": 0.0172,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_003",
+      "score": 0.0169,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_010",
+      "score": 0.0167,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_005",
+      "score": 0.0164,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_007",
+      "score": 0.0164,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_001",
+      "score": 0.0161,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_009",
+      "score": 0.0161,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_003",
+      "score": 0.0156,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_001",
+      "score": 0.0152,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.0147,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_007",
+      "score": 0.0143,
+      "co_count": 1
+    }
+  ],
+  "bty_006": [
+    {
+      "product_id": "bty_005",
+      "score": 0.2041,
+      "co_count": 10
+    },
+    {
+      "product_id": "bty_012",
+      "score": 0.1458,
+      "co_count": 7
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.04,
+      "co_count": 2
+    },
+    {
+      "product_id": "bby_002",
+      "score": 0.0299,
+      "co_count": 2
+    },
+    {
+      "product_id": "sup_007",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_005",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_007",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_008",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_004",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_007",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_009",
+      "score": 0.0175,
+      "co_count": 1
+    }
+  ],
+  "bty_011": [
+    {
+      "product_id": "bty_008",
+      "score": 0.0571,
+      "co_count": 2
+    },
+    {
+      "product_id": "wel_006",
+      "score": 0.0571,
+      "co_count": 2
+    },
+    {
+      "product_id": "bby_006",
+      "score": 0.0488,
+      "co_count": 2
+    },
+    {
+      "product_id": "bby_003",
+      "score": 0.0476,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_007",
+      "score": 0.037,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_007",
+      "score": 0.0345,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_010",
+      "score": 0.0323,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_005",
+      "score": 0.0323,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_003",
+      "score": 0.0303,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_009",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_012",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_002",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_002",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_013",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_012",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_001",
+      "score": 0.0222,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_010",
+      "score": 0.0208,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_005",
+      "score": 0.0204,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_004",
+      "score": 0.0196,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_010",
+      "score": 0.0175,
+      "co_count": 1
+    }
+  ],
+  "bby_003": [
+    {
+      "product_id": "bby_001",
+      "score": 0.1081,
+      "co_count": 8
+    },
+    {
+      "product_id": "bby_004",
+      "score": 0.1029,
+      "co_count": 7
+    },
+    {
+      "product_id": "bty_011",
+      "score": 0.0476,
+      "co_count": 2
+    },
+    {
+      "product_id": "hyg_002",
+      "score": 0.0426,
+      "co_count": 2
+    },
+    {
+      "product_id": "hyg_001",
+      "score": 0.037,
+      "co_count": 2
+    },
+    {
+      "product_id": "bby_005",
+      "score": 0.0339,
+      "co_count": 2
+    },
+    {
+      "product_id": "bby_002",
+      "score": 0.0294,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_007",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_008",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_007",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_006",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_008",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_004",
+      "score": 0.0222,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_011",
+      "score": 0.0213,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_013",
+      "score": 0.02,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.0192,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_006",
+      "score": 0.0192,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_004",
+      "score": 0.0164,
+      "co_count": 1
+    }
+  ],
+  "bby_005": [
+    {
+      "product_id": "bby_006",
+      "score": 0.1321,
+      "co_count": 7
+    },
+    {
+      "product_id": "wel_007",
+      "score": 0.0426,
+      "co_count": 2
+    },
+    {
+      "product_id": "sup_008",
+      "score": 0.0417,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_006",
+      "score": 0.0408,
+      "co_count": 2
+    },
+    {
+      "product_id": "wel_002",
+      "score": 0.0392,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_009",
+      "score": 0.0385,
+      "co_count": 2
+    },
+    {
+      "product_id": "wel_001",
+      "score": 0.0385,
+      "co_count": 2
+    },
+    {
+      "product_id": "bty_001",
+      "score": 0.0357,
+      "co_count": 2
+    },
+    {
+      "product_id": "bby_003",
+      "score": 0.0339,
+      "co_count": 2
+    },
+    {
+      "product_id": "bty_012",
+      "score": 0.0328,
+      "co_count": 2
+    },
+    {
+      "product_id": "bty_005",
+      "score": 0.0308,
+      "co_count": 2
+    },
+    {
+      "product_id": "bty_004",
+      "score": 0.0299,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_007",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_011",
+      "score": 0.0213,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_008",
+      "score": 0.0208,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_008",
+      "score": 0.0196,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_012",
+      "score": 0.0189,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_003",
+      "score": 0.0175,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_001",
+      "score": 0.0175,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.0169,
+      "co_count": 1
+    }
+  ],
+  "med_009": [
+    {
+      "product_id": "med_013",
+      "score": 0.2571,
+      "co_count": 9
+    },
+    {
+      "product_id": "wel_006",
+      "score": 0.0526,
+      "co_count": 2
+    },
+    {
+      "product_id": "bby_005",
+      "score": 0.0385,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_011",
+      "score": 0.0303,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_010",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_005",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_007",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_011",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_010",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_008",
+      "score": 0.0256,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_001",
+      "score": 0.0256,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_010",
+      "score": 0.0196,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_004",
+      "score": 0.0185,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_002",
+      "score": 0.0161,
+      "co_count": 1
+    }
+  ],
+  "sup_011": [
+    {
+      "product_id": "med_002",
+      "score": 0.0476,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_009",
+      "score": 0.0455,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_007",
+      "score": 0.0385,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_002",
+      "score": 0.0385,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_008",
+      "score": 0.037,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_002",
+      "score": 0.0345,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_002",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_012",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_001",
+      "score": 0.0161,
+      "co_count": 1
+    }
+  ],
+  "sup_002": [
+    {
+      "product_id": "sup_001",
+      "score": 0.2558,
+      "co_count": 11
+    },
+    {
+      "product_id": "sup_012",
+      "score": 0.1905,
+      "co_count": 8
+    },
+    {
+      "product_id": "sup_011",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_008",
+      "score": 0.0256,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_009",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_006",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_002",
+      "score": 0.0217,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_003",
+      "score": 0.0204,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_002",
+      "score": 0.0204,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_010",
+      "score": 0.0169,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_005",
+      "score": 0.0164,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_004",
+      "score": 0.0161,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_004",
+      "score": 0.0156,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_005",
+      "score": 0.0152,
+      "co_count": 1
+    }
+  ],
+  "med_012": [
+    {
+      "product_id": "med_004",
+      "score": 0.303,
+      "co_count": 10
+    },
+    {
+      "product_id": "med_008",
+      "score": 0.05,
+      "co_count": 2
+    },
+    {
+      "product_id": "bby_006",
+      "score": 0.0417,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_003",
+      "score": 0.0323,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_011",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_005",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_009",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_006",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_003",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_011",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_005",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_006",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_012",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_013",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_002",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.0204,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_004",
+      "score": 0.0141,
+      "co_count": 1
+    }
+  ],
+  "med_011": [
+    {
+      "product_id": "wel_007",
+      "score": 0.0357,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_003",
+      "score": 0.0333,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_006",
+      "score": 0.0333,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_010",
+      "score": 0.0323,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_009",
+      "score": 0.0303,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_001",
+      "score": 0.0303,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_012",
+      "score": 0.0303,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_012",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_009",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_012",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_001",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.0256,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_006",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_010",
+      "score": 0.0222,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_005",
+      "score": 0.0217,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_005",
+      "score": 0.0213,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_004",
+      "score": 0.0208,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_002",
+      "score": 0.0179,
+      "co_count": 1
+    }
+  ],
+  "sup_003": [
+    {
+      "product_id": "sup_004",
+      "score": 0.1818,
+      "co_count": 14
+    },
+    {
+      "product_id": "sup_010",
+      "score": 0.1585,
+      "co_count": 13
+    },
+    {
+      "product_id": "sup_013",
+      "score": 0.1364,
+      "co_count": 9
+    },
+    {
+      "product_id": "sup_008",
+      "score": 0.0448,
+      "co_count": 3
+    },
+    {
+      "product_id": "sup_009",
+      "score": 0.0299,
+      "co_count": 2
+    },
+    {
+      "product_id": "sup_012",
+      "score": 0.027,
+      "co_count": 2
+    },
+    {
+      "product_id": "hyg_004",
+      "score": 0.0217,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_005",
+      "score": 0.0147,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_010",
+      "score": 0.0147,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_011",
+      "score": 0.0143,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_006",
+      "score": 0.0143,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_007",
+      "score": 0.0139,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_012",
+      "score": 0.0137,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_006",
+      "score": 0.0137,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_003",
+      "score": 0.013,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_006",
+      "score": 0.0125,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_012",
+      "score": 0.0122,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_005",
+      "score": 0.0115,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_004",
+      "score": 0.0114,
+      "co_count": 1
+    }
+  ],
+  "sup_009": [
+    {
+      "product_id": "sup_006",
+      "score": 0.0667,
+      "co_count": 2
+    },
+    {
+      "product_id": "sup_011",
+      "score": 0.0455,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_005",
+      "score": 0.0345,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_004",
+      "score": 0.0333,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_005",
+      "score": 0.0303,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_007",
+      "score": 0.0303,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_003",
+      "score": 0.0299,
+      "co_count": 2
+    },
+    {
+      "product_id": "wel_006",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_002",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_003",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_012",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_002",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_012",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_001",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_009",
+      "score": 0.0217,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_004",
+      "score": 0.0204,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_004",
+      "score": 0.0185,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_004",
+      "score": 0.0161,
+      "co_count": 1
+    }
+  ],
+  "sup_013": [
+    {
+      "product_id": "sup_003",
+      "score": 0.1364,
+      "co_count": 9
+    },
+    {
+      "product_id": "bty_002",
+      "score": 0.0769,
+      "co_count": 3
+    },
+    {
+      "product_id": "hyg_006",
+      "score": 0.0435,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_003",
+      "score": 0.0357,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_008",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_012",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_009",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_012",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_003",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_001",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_009",
+      "score": 0.0192,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_005",
+      "score": 0.0189,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_010",
+      "score": 0.0164,
+      "co_count": 1
+    }
+  ],
+  "med_008": [
+    {
+      "product_id": "med_012",
+      "score": 0.05,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_003",
+      "score": 0.04,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_007",
+      "score": 0.0357,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_003",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_010",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_005",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_012",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_001",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_006",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_013",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_002",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_001",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_013",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_003",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_003",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_006",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_001",
+      "score": 0.0217,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_010",
+      "score": 0.0204,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_005",
+      "score": 0.0196,
+      "co_count": 1
+    }
+  ],
+  "med_006": [
+    {
+      "product_id": "med_001",
+      "score": 0.2424,
+      "co_count": 8
+    },
+    {
+      "product_id": "bby_005",
+      "score": 0.0408,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_002",
+      "score": 0.0333,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_005",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_001",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_012",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_003",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_006",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_007",
+      "score": 0.0227,
+      "co_count": 1
+    }
+  ],
+  "sup_007": [
+    {
+      "product_id": "med_007",
+      "score": 0.0435,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_010",
+      "score": 0.037,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_008",
+      "score": 0.0357,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_011",
+      "score": 0.0345,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_007",
+      "score": 0.0323,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_006",
+      "score": 0.0312,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_008",
+      "score": 0.0312,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_001",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_013",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_006",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_006",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_005",
+      "score": 0.0222,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_005",
+      "score": 0.0196,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_004",
+      "score": 0.0192,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_010",
+      "score": 0.0189,
+      "co_count": 1
+    }
+  ],
+  "wel_006": [
+    {
+      "product_id": "bty_011",
+      "score": 0.0571,
+      "co_count": 2
+    },
+    {
+      "product_id": "wel_003",
+      "score": 0.0571,
+      "co_count": 2
+    },
+    {
+      "product_id": "wel_002",
+      "score": 0.0541,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_009",
+      "score": 0.0526,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_013",
+      "score": 0.0476,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_007",
+      "score": 0.0333,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_007",
+      "score": 0.0312,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_007",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_010",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_009",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_013",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_001",
+      "score": 0.0274,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_008",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_010",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_005",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_012",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_005",
+      "score": 0.0192,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_004",
+      "score": 0.0179,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_010",
+      "score": 0.0167,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_004",
+      "score": 0.0149,
+      "co_count": 1
+    }
+  ],
+  "wel_003": [
+    {
+      "product_id": "wel_007",
+      "score": 0.0667,
+      "co_count": 2
+    },
+    {
+      "product_id": "sup_008",
+      "score": 0.0645,
+      "co_count": 2
+    },
+    {
+      "product_id": "wel_006",
+      "score": 0.0571,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_011",
+      "score": 0.0333,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_004",
+      "score": 0.0312,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_011",
+      "score": 0.0303,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_006",
+      "score": 0.0303,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_008",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_007",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_005",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_002",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_008",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_001",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_011",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_003",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_012",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_006",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_001",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_007",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_004",
+      "score": 0.0196,
+      "co_count": 1
+    }
+  ],
+  "wel_007": [
+    {
+      "product_id": "wel_003",
+      "score": 0.0667,
+      "co_count": 2
+    },
+    {
+      "product_id": "wel_002",
+      "score": 0.0625,
+      "co_count": 2
+    },
+    {
+      "product_id": "bby_005",
+      "score": 0.0426,
+      "co_count": 2
+    },
+    {
+      "product_id": "hyg_008",
+      "score": 0.0385,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_011",
+      "score": 0.0357,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_002",
+      "score": 0.0357,
+      "co_count": 2
+    },
+    {
+      "product_id": "wel_008",
+      "score": 0.0345,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_010",
+      "score": 0.0312,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_006",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_009",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_013",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_006",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_003",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_005",
+      "score": 0.0189,
+      "co_count": 1
+    }
+  ],
+  "bty_012": [
+    {
+      "product_id": "bty_005",
+      "score": 0.1481,
+      "co_count": 8
+    },
+    {
+      "product_id": "bty_006",
+      "score": 0.1458,
+      "co_count": 7
+    },
+    {
+      "product_id": "bby_005",
+      "score": 0.0328,
+      "co_count": 2
+    },
+    {
+      "product_id": "sup_011",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_002",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_009",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_004",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_005",
+      "score": 0.0213,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_012",
+      "score": 0.02,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_006",
+      "score": 0.0185,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_004",
+      "score": 0.0159,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_004",
+      "score": 0.0147,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_003",
+      "score": 0.0122,
+      "co_count": 1
+    }
+  ],
+  "med_004": [
+    {
+      "product_id": "med_012",
+      "score": 0.303,
+      "co_count": 10
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.0465,
+      "co_count": 2
+    },
+    {
+      "product_id": "wel_004",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_007",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_003",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_013",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_006",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_003",
+      "score": 0.0222,
+      "co_count": 1
+    }
+  ],
+  "wel_004": [
+    {
+      "product_id": "med_007",
+      "score": 0.0385,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_002",
+      "score": 0.0345,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_009",
+      "score": 0.0333,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_003",
+      "score": 0.0312,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_010",
+      "score": 0.0303,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_004",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_001",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_012",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_003",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_013",
+      "score": 0.0256,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_012",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_001",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_010",
+      "score": 0.0213,
+      "co_count": 1
+    }
+  ],
+  "med_001": [
+    {
+      "product_id": "med_006",
+      "score": 0.2424,
+      "co_count": 8
+    },
+    {
+      "product_id": "sup_012",
+      "score": 0.0455,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_007",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_011",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_002",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_008",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_013",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_008",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_005",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_001",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_012",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_013",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_009",
+      "score": 0.0217,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_001",
+      "score": 0.0204,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.0204,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_006",
+      "score": 0.02,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_005",
+      "score": 0.0179,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_005",
+      "score": 0.0175,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_004",
+      "score": 0.0172,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_005",
+      "score": 0.0161,
+      "co_count": 1
+    }
+  ],
+  "wel_008": [
+    {
+      "product_id": "hyg_001",
+      "score": 0.0476,
+      "co_count": 2
+    },
+    {
+      "product_id": "bty_005",
+      "score": 0.0435,
+      "co_count": 2
+    },
+    {
+      "product_id": "wel_007",
+      "score": 0.0345,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_010",
+      "score": 0.0312,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_007",
+      "score": 0.0303,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_008",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_001",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_002",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_012",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_001",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_006",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_003",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_005",
+      "score": 0.0208,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_004",
+      "score": 0.0204,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_002",
+      "score": 0.0175,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_004",
+      "score": 0.0161,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_001",
+      "score": 0.0145,
+      "co_count": 1
+    }
+  ],
+  "bby_008": [
+    {
+      "product_id": "wel_002",
+      "score": 0.0541,
+      "co_count": 2
+    },
+    {
+      "product_id": "wel_001",
+      "score": 0.0526,
+      "co_count": 2
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.0455,
+      "co_count": 2
+    },
+    {
+      "product_id": "hyg_007",
+      "score": 0.0435,
+      "co_count": 2
+    },
+    {
+      "product_id": "sup_011",
+      "score": 0.037,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_003",
+      "score": 0.037,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_002",
+      "score": 0.0328,
+      "co_count": 2
+    },
+    {
+      "product_id": "hyg_008",
+      "score": 0.0323,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_007",
+      "score": 0.0312,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_002",
+      "score": 0.0303,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_008",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_003",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_002",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_012",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_002",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_006",
+      "score": 0.0222,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_001",
+      "score": 0.0208,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_009",
+      "score": 0.0196,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_004",
+      "score": 0.0149,
+      "co_count": 1
+    }
+  ],
+  "med_002": [
+    {
+      "product_id": "med_013",
+      "score": 0.0556,
+      "co_count": 2
+    },
+    {
+      "product_id": "sup_011",
+      "score": 0.0476,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_004",
+      "score": 0.0345,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_006",
+      "score": 0.0333,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_010",
+      "score": 0.0323,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_008",
+      "score": 0.0303,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_003",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_001",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.0256,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_007",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_012",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_001",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_004",
+      "score": 0.0208,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_010",
+      "score": 0.0185,
+      "co_count": 1
+    }
+  ],
+  "med_013": [
+    {
+      "product_id": "med_009",
+      "score": 0.2571,
+      "co_count": 9
+    },
+    {
+      "product_id": "med_007",
+      "score": 0.0606,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_002",
+      "score": 0.0556,
+      "co_count": 2
+    },
+    {
+      "product_id": "wel_006",
+      "score": 0.0476,
+      "co_count": 2
+    },
+    {
+      "product_id": "hyg_005",
+      "score": 0.0328,
+      "co_count": 2
+    },
+    {
+      "product_id": "sup_007",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_007",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_004",
+      "score": 0.0256,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_011",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_010",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_008",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_004",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_002",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_007",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_002",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.0204,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_003",
+      "score": 0.02,
+      "co_count": 1
+    }
+  ],
+  "med_007": [
+    {
+      "product_id": "med_013",
+      "score": 0.0606,
+      "co_count": 2
+    },
+    {
+      "product_id": "sup_007",
+      "score": 0.0435,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_004",
+      "score": 0.0385,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_011",
+      "score": 0.037,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_008",
+      "score": 0.0357,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_006",
+      "score": 0.0333,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_001",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_003",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_003",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_001",
+      "score": 0.0256,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_005",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_005",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_004",
+      "score": 0.0222,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_004",
+      "score": 0.02,
+      "co_count": 1
+    }
+  ],
+  "wel_001": [
+    {
+      "product_id": "bby_008",
+      "score": 0.0526,
+      "co_count": 2
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.0455,
+      "co_count": 2
+    },
+    {
+      "product_id": "bby_005",
+      "score": 0.0385,
+      "co_count": 2
+    },
+    {
+      "product_id": "bby_004",
+      "score": 0.0303,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_011",
+      "score": 0.0303,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_008",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_010",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_004",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_008",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_006",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_003",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_010",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_008",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_007",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_002",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_005",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_009",
+      "score": 0.0256,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_001",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_003",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_006",
+      "score": 0.0222,
+      "co_count": 1
+    }
+  ],
+  "med_010": [
+    {
+      "product_id": "med_005",
+      "score": 0.32,
+      "co_count": 8
+    },
+    {
+      "product_id": "med_011",
+      "score": 0.0323,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_002",
+      "score": 0.0323,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_007",
+      "score": 0.0312,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_008",
+      "score": 0.0312,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_004",
+      "score": 0.0303,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_008",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_001",
+      "score": 0.0282,
+      "co_count": 2
+    },
+    {
+      "product_id": "wel_002",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_001",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_009",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_006",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_013",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_002",
+      "score": 0.0167,
+      "co_count": 1
+    }
+  ],
+  "med_003": [
+    {
+      "product_id": "med_008",
+      "score": 0.04,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_002",
+      "score": 0.0385,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_008",
+      "score": 0.037,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_013",
+      "score": 0.0357,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_002",
+      "score": 0.0357,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_002",
+      "score": 0.0345,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_003",
+      "score": 0.0345,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_012",
+      "score": 0.0323,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_003",
+      "score": 0.0323,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_006",
+      "score": 0.0294,
+      "co_count": 1
+    }
+  ],
+  "wel_002": [
+    {
+      "product_id": "wel_007",
+      "score": 0.0625,
+      "co_count": 2
+    },
+    {
+      "product_id": "wel_006",
+      "score": 0.0541,
+      "co_count": 2
+    },
+    {
+      "product_id": "bby_008",
+      "score": 0.0541,
+      "co_count": 2
+    },
+    {
+      "product_id": "bby_005",
+      "score": 0.0392,
+      "co_count": 2
+    },
+    {
+      "product_id": "sup_011",
+      "score": 0.0385,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_003",
+      "score": 0.0385,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_008",
+      "score": 0.0333,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_005",
+      "score": 0.0303,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_003",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_010",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_001",
+      "score": 0.0278,
+      "co_count": 2
+    },
+    {
+      "product_id": "bty_007",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_001",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_002",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_009",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_013",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_003",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_002",
+      "score": 0.0217,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_009",
+      "score": 0.02,
+      "co_count": 1
+    }
+  ],
+  "sup_012": [
+    {
+      "product_id": "sup_002",
+      "score": 0.1905,
+      "co_count": 8
+    },
+    {
+      "product_id": "sup_006",
+      "score": 0.0541,
+      "co_count": 2
+    },
+    {
+      "product_id": "bty_009",
+      "score": 0.0465,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_001",
+      "score": 0.0455,
+      "co_count": 2
+    },
+    {
+      "product_id": "hyg_008",
+      "score": 0.0303,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_011",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_010",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_008",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_008",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_003",
+      "score": 0.027,
+      "co_count": 2
+    },
+    {
+      "product_id": "bty_007",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_008",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_008",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_002",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_002",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_001",
+      "score": 0.0222,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_003",
+      "score": 0.0222,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.0213,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_012",
+      "score": 0.02,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_001",
+      "score": 0.02,
+      "co_count": 1
+    }
+  ],
+  "sup_004": [
+    {
+      "product_id": "sup_003",
+      "score": 0.1818,
+      "co_count": 14
+    },
+    {
+      "product_id": "sup_010",
+      "score": 0.1642,
+      "co_count": 11
+    },
+    {
+      "product_id": "bty_009",
+      "score": 0.0526,
+      "co_count": 3
+    },
+    {
+      "product_id": "sup_005",
+      "score": 0.04,
+      "co_count": 2
+    },
+    {
+      "product_id": "wel_006",
+      "score": 0.0179,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_006",
+      "score": 0.0161,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_001",
+      "score": 0.0161,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_002",
+      "score": 0.0156,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_010",
+      "score": 0.0147,
+      "co_count": 1
+    }
+  ],
+  "hyg_010": [
+    {
+      "product_id": "hyg_009",
+      "score": 0.2549,
+      "co_count": 13
+    },
+    {
+      "product_id": "med_011",
+      "score": 0.0222,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_004",
+      "score": 0.0213,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_011",
+      "score": 0.0208,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_008",
+      "score": 0.0204,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_012",
+      "score": 0.0196,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_009",
+      "score": 0.0196,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_002",
+      "score": 0.0192,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_009",
+      "score": 0.0185,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_003",
+      "score": 0.0182,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_006",
+      "score": 0.0175,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_006",
+      "score": 0.0172,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_002",
+      "score": 0.0169,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_004",
+      "score": 0.0147,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_005",
+      "score": 0.0143,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_002",
+      "score": 0.0135,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_004",
+      "score": 0.0127,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_001",
+      "score": 0.0116,
+      "co_count": 1
+    }
+  ],
+  "bty_007": [
+    {
+      "product_id": "sup_011",
+      "score": 0.0385,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_007",
+      "score": 0.0323,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_009",
+      "score": 0.0303,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_008",
+      "score": 0.0303,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_008",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_003",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_004",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_002",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_001",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_002",
+      "score": 0.0256,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_012",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_013",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_006",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_007",
+      "score": 0.0217,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_001",
+      "score": 0.0213,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_004",
+      "score": 0.0189,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_005",
+      "score": 0.0175,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_010",
+      "score": 0.0169,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_002",
+      "score": 0.0164,
+      "co_count": 1
+    }
+  ],
+  "bty_003": [
+    {
+      "product_id": "bty_002",
+      "score": 0.3438,
+      "co_count": 11
+    },
+    {
+      "product_id": "med_003",
+      "score": 0.0345,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_002",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_009",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_005",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_004",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_013",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_006",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_004",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_008",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_003",
+      "score": 0.0222,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_002",
+      "score": 0.0204,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_004",
+      "score": 0.0179,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_002",
+      "score": 0.0156,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_001",
+      "score": 0.0132,
+      "co_count": 1
+    }
+  ],
+  "sup_006": [
+    {
+      "product_id": "sup_009",
+      "score": 0.0667,
+      "co_count": 2
+    },
+    {
+      "product_id": "sup_012",
+      "score": 0.0541,
+      "co_count": 2
+    },
+    {
+      "product_id": "hyg_008",
+      "score": 0.0357,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_011",
+      "score": 0.0333,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_003",
+      "score": 0.0303,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_005",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_003",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_001",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_002",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_009",
+      "score": 0.0208,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_005",
+      "score": 0.0204,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_010",
+      "score": 0.0175,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_004",
+      "score": 0.0156,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_003",
+      "score": 0.0143,
+      "co_count": 1
+    }
+  ],
+  "hyg_006": [
+    {
+      "product_id": "hyg_012",
+      "score": 0.2051,
+      "co_count": 8
+    },
+    {
+      "product_id": "sup_013",
+      "score": 0.0435,
+      "co_count": 2
+    },
+    {
+      "product_id": "hyg_009",
+      "score": 0.0351,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_003",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_011",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_006",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_008",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_001",
+      "score": 0.0217,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_011",
+      "score": 0.0213,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_002",
+      "score": 0.0208,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_001",
+      "score": 0.02,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_001",
+      "score": 0.0182,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_010",
+      "score": 0.0172,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_005",
+      "score": 0.0167,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_004",
+      "score": 0.0164,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_003",
+      "score": 0.0125,
+      "co_count": 1
+    }
+  ],
+  "bby_001": [
+    {
+      "product_id": "bby_004",
+      "score": 0.1839,
+      "co_count": 16
+    },
+    {
+      "product_id": "bby_002",
+      "score": 0.1529,
+      "co_count": 13
+    },
+    {
+      "product_id": "bby_003",
+      "score": 0.1081,
+      "co_count": 8
+    },
+    {
+      "product_id": "med_010",
+      "score": 0.0282,
+      "co_count": 2
+    },
+    {
+      "product_id": "wel_002",
+      "score": 0.0278,
+      "co_count": 2
+    },
+    {
+      "product_id": "wel_006",
+      "score": 0.0274,
+      "co_count": 2
+    },
+    {
+      "product_id": "sup_011",
+      "score": 0.0161,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_008",
+      "score": 0.0152,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_010",
+      "score": 0.0145,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_008",
+      "score": 0.0145,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_001",
+      "score": 0.0135,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_003",
+      "score": 0.0132,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_003",
+      "score": 0.0128,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.0125,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_010",
+      "score": 0.0116,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_009",
+      "score": 0.0116,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_005",
+      "score": 0.0114,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_005",
+      "score": 0.0108,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_010",
+      "score": 0.0105,
+      "co_count": 1
+    }
+  ],
+  "bby_006": [
+    {
+      "product_id": "bby_005",
+      "score": 0.1321,
+      "co_count": 7
+    },
+    {
+      "product_id": "bty_011",
+      "score": 0.0488,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_012",
+      "score": 0.0417,
+      "co_count": 2
+    },
+    {
+      "product_id": "hyg_003",
+      "score": 0.0417,
+      "co_count": 2
+    },
+    {
+      "product_id": "sup_007",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_010",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_003",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_001",
+      "score": 0.0222,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_008",
+      "score": 0.0222,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_012",
+      "score": 0.0222,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_011",
+      "score": 0.0217,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_002",
+      "score": 0.0217,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_009",
+      "score": 0.0208,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_003",
+      "score": 0.0192,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_012",
+      "score": 0.0185,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_010",
+      "score": 0.0175,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_009",
+      "score": 0.0175,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_004",
+      "score": 0.0161,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_004",
+      "score": 0.0137,
+      "co_count": 1
+    }
+  ],
+  "sup_001": [
+    {
+      "product_id": "sup_002",
+      "score": 0.2558,
+      "co_count": 11
+    },
+    {
+      "product_id": "sup_005",
+      "score": 0.2424,
+      "co_count": 8
+    },
+    {
+      "product_id": "sup_010",
+      "score": 0.0308,
+      "co_count": 2
+    },
+    {
+      "product_id": "hyg_008",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_008",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_006",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_003",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_009",
+      "score": 0.0208,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_001",
+      "score": 0.0204,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_005",
+      "score": 0.0172,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_004",
+      "score": 0.0161,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_005",
+      "score": 0.0156,
+      "co_count": 1
+    }
+  ],
+  "sup_008": [
+    {
+      "product_id": "bty_010",
+      "score": 0.069,
+      "co_count": 2
+    },
+    {
+      "product_id": "wel_003",
+      "score": 0.0645,
+      "co_count": 2
+    },
+    {
+      "product_id": "sup_003",
+      "score": 0.0448,
+      "co_count": 3
+    },
+    {
+      "product_id": "bby_005",
+      "score": 0.0417,
+      "co_count": 2
+    },
+    {
+      "product_id": "hyg_004",
+      "score": 0.037,
+      "co_count": 2
+    },
+    {
+      "product_id": "sup_007",
+      "score": 0.0357,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_007",
+      "score": 0.0294,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_008",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_012",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_001",
+      "score": 0.0286,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_011",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_012",
+      "score": 0.027,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_007",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_001",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_010",
+      "score": 0.0179,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_002",
+      "score": 0.0172,
+      "co_count": 1
+    }
+  ],
+  "hyg_002": [
+    {
+      "product_id": "hyg_001",
+      "score": 0.4167,
+      "co_count": 15
+    },
+    {
+      "product_id": "bby_003",
+      "score": 0.0426,
+      "co_count": 2
+    },
+    {
+      "product_id": "sup_011",
+      "score": 0.0345,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_003",
+      "score": 0.0345,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_009",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_011",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_002",
+      "score": 0.025,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_008",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_011",
+      "score": 0.0238,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_012",
+      "score": 0.0233,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_009",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_001",
+      "score": 0.0222,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_006",
+      "score": 0.0208,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_002",
+      "score": 0.0204,
+      "co_count": 1
+    },
+    {
+      "product_id": "hyg_009",
+      "score": 0.0189,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_004",
+      "score": 0.0179,
+      "co_count": 1
+    }
+  ],
+  "bty_013": [
+    {
+      "product_id": "bty_004",
+      "score": 0.2093,
+      "co_count": 9
+    },
+    {
+      "product_id": "wel_006",
+      "score": 0.0278,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_003",
+      "score": 0.0263,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_001",
+      "score": 0.025,
+      "co_count": 1
+    }
+  ],
+  "hyg_007": [
+    {
+      "product_id": "hyg_004",
+      "score": 0.193,
+      "co_count": 11
+    },
+    {
+      "product_id": "hyg_005",
+      "score": 0.1552,
+      "co_count": 9
+    },
+    {
+      "product_id": "bby_008",
+      "score": 0.0435,
+      "co_count": 2
+    },
+    {
+      "product_id": "hyg_001",
+      "score": 0.0364,
+      "co_count": 2
+    },
+    {
+      "product_id": "med_002",
+      "score": 0.0244,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_003",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "med_006",
+      "score": 0.0227,
+      "co_count": 1
+    },
+    {
+      "product_id": "bty_007",
+      "score": 0.0217,
+      "co_count": 1
+    },
+    {
+      "product_id": "wel_001",
+      "score": 0.0213,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_005",
+      "score": 0.0164,
+      "co_count": 1
+    },
+    {
+      "product_id": "sup_010",
+      "score": 0.0147,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_002",
+      "score": 0.0143,
+      "co_count": 1
+    },
+    {
+      "product_id": "bby_004",
+      "score": 0.0133,
+      "co_count": 1
+    }
+  ]
+}

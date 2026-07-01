@@ -1,0 +1,20 @@
+[
+  {
+    "user_id": "user_carlos_fitness",
+    "name": "Carlos Silva",
+    "persona": "fitness_health",
+    "description": "Jovem esportista, foco em suplementação e performance"
+  },
+  {
+    "user_id": "user_ana_beauty",
+    "name": "Ana Oliveira",
+    "persona": "beauty_skincare",
+    "description": "Profissional focada em skincare e beleza premium"
+  },
+  {
+    "user_id": "user_roberto_family",
+    "name": "Roberto Mendes",
+    "persona": "family_medications",
+    "description": "Pai de família, compras práticas de medicamentos e baby"
+  }
+]
