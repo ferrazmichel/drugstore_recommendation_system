@@ -1,0 +1,16 @@
+apiVersion: 1
+datasources:
+  - name: FarmaVida PostgreSQL
+    type: postgres
+    url: farmavida-postgres.internal.politetree-367e02b0.eastus2.azurecontainerapps.io:5432
+    database: farmavida
+    user: farmavidaadmin
+    secureJsonData:
+      password: FarmaVida2026Pg
+    jsonData:
+      sslmode: disable
+      maxOpenConns: 5
+      maxIdleConns: 2
+      connMaxLifetime: 14400
+    isDefault: true
+    editable: true

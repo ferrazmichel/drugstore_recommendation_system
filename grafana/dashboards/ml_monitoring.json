@@ -1,0 +1,141 @@
+{
+  "annotations": { "list": [] },
+  "title": "FarmaVida ML Monitoring",
+  "uid": "farmavida-ml-monitoring",
+  "version": 1,
+  "panels": [
+    {
+      "id": 1,
+      "title": "Hit Rate @10 Over Time",
+      "type": "timeseries",
+      "gridPos": { "h": 8, "w": 12, "x": 0, "y": 0 },
+      "targets": [{
+        "rawSql": "SELECT sim_day as time, metric_value as \"Hit Rate @10\" FROM metric_logs WHERE metric_name = 'hit_rate_10' ORDER BY sim_day",
+        "format": "time_series",
+        "refId": "A"
+      }],
+      "fieldConfig": {
+        "defaults": {
+          "thresholds": {
+            "steps": [
+              { "color": "red", "value": 0.10 },
+              { "color": "yellow", "value": 0.15 },
+              { "color": "green", "value": 0.20 }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": 2,
+      "title": "Coverage & Diversity",
+      "type": "timeseries",
+      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 0 },
+      "targets": [
+        {
+          "rawSql": "SELECT sim_day as time, metric_value as \"Coverage\" FROM metric_logs WHERE metric_name = 'coverage' ORDER BY sim_day",
+          "format": "time_series",
+          "refId": "A"
+        },
+        {
+          "rawSql": "SELECT sim_day as time, metric_value as \"Diversity\" FROM metric_logs WHERE metric_name = 'diversity' ORDER BY sim_day",
+          "format": "time_series",
+          "refId": "B"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Drift Signals",
+      "type": "timeseries",
+      "gridPos": { "h": 8, "w": 12, "x": 0, "y": 8 },
+      "targets": [{
+        "rawSql": "SELECT sim_day as time, drift_score as \"Drift Score\", feature_name FROM drift_logs ORDER BY sim_day",
+        "format": "time_series",
+        "refId": "A"
+      }]
+    },
+    {
+      "id": 4,
+      "title": "Daily Purchases & Conversion",
+      "type": "timeseries",
+      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 8 },
+      "targets": [
+        {
+          "rawSql": "SELECT sim_day as time, metric_value as \"Purchases\" FROM metric_logs WHERE metric_name = 'total_purchases' ORDER BY sim_day",
+          "format": "time_series",
+          "refId": "A"
+        },
+        {
+          "rawSql": "SELECT sim_day as time, metric_value * 100 as \"Conversion %\" FROM metric_logs WHERE metric_name = 'conversion_rate' ORDER BY sim_day",
+          "format": "time_series",
+          "refId": "B"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Alerts Timeline",
+      "type": "table",
+      "gridPos": { "h": 6, "w": 24, "x": 0, "y": 16 },
+      "targets": [{
+        "rawSql": "SELECT sim_day as \"Day\", severity as \"Severity\", alert_type as \"Type\", message as \"Message\", created_at as \"Time\" FROM alert_logs ORDER BY created_at DESC LIMIT 20",
+        "format": "table",
+        "refId": "A"
+      }]
+    },
+    {
+      "id": 6,
+      "title": "Model Versions",
+      "type": "table",
+      "gridPos": { "h": 6, "w": 12, "x": 0, "y": 22 },
+      "targets": [{
+        "rawSql": "SELECT version as \"Version\", stage as \"Stage\", trained_on_day as \"Trained Day\", val_loss as \"Val Loss\", hit_rate_10 as \"Hit@10\", created_at as \"Created\" FROM model_versions ORDER BY created_at DESC LIMIT 10",
+        "format": "table",
+        "refId": "A"
+      }]
+    },
+    {
+      "id": 7,
+      "title": "Category Distribution (Current vs Reference)",
+      "type": "barchart",
+      "gridPos": { "h": 6, "w": 12, "x": 12, "y": 22 },
+      "targets": [{
+        "rawSql": "SELECT p.category, COUNT(*) as interactions FROM interactions i JOIN products p ON i.product_id = p.id WHERE i.sim_day = (SELECT MAX(sim_day) FROM interactions) GROUP BY p.category ORDER BY interactions DESC",
+        "format": "table",
+        "refId": "A"
+      }]
+    },
+    {
+      "id": 8,
+      "title": "Average Rating Trend",
+      "type": "timeseries",
+      "gridPos": { "h": 6, "w": 12, "x": 0, "y": 28 },
+      "targets": [{
+        "rawSql": "SELECT sim_day as time, metric_value as \"Avg Rating\" FROM metric_logs WHERE metric_name = 'avg_rating' ORDER BY sim_day",
+        "format": "time_series",
+        "refId": "A"
+      }]
+    },
+    {
+      "id": 9,
+      "title": "Shadow Scoring Results",
+      "type": "timeseries",
+      "gridPos": { "h": 6, "w": 12, "x": 12, "y": 28 },
+      "targets": [
+        {
+          "rawSql": "SELECT sim_day as time, AVG(CASE WHEN champion_hit THEN 1 ELSE 0 END)::float as \"Champion Hit Rate\" FROM shadow_scores GROUP BY sim_day ORDER BY sim_day",
+          "format": "time_series",
+          "refId": "A"
+        },
+        {
+          "rawSql": "SELECT sim_day as time, AVG(CASE WHEN challenger_hit THEN 1 ELSE 0 END)::float as \"Challenger Hit Rate\" FROM shadow_scores GROUP BY sim_day ORDER BY sim_day",
+          "format": "time_series",
+          "refId": "B"
+        }
+      ]
+    }
+  ],
+  "time": { "from": "now-30d", "to": "now" },
+  "refresh": "5m"
+}

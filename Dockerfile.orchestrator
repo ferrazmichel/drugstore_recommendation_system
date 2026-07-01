@@ -1,0 +1,22 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+# Install dependencies
+COPY requirements-prod.txt .
+RUN pip install --no-cache-dir -r requirements-prod.txt
+
+# Copy source code and data
+COPY src/ ./src/
+COPY data/ ./data/
+COPY artifacts/ ./artifacts/
+COPY configs/ ./configs/
+
+# Environment variables (overridden at deployment)
+ENV DATABASE_URL="sqlite:///data/farmavida_monitoring.db"
+ENV MLFLOW_TRACKING_URI="https://farmavida-mlflow.politetree-367e02b0.eastus2.azurecontainerapps.io"
+ENV CYCLE_INTERVAL_SECONDS="900"
+ENV ALERT_EMAIL_TO="ferrazmichel@gmail.com"
+
+# Run orchestrator
+CMD ["python", "-m", "src.orchestrator.main"]

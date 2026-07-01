@@ -35,3 +35,4 @@ Thumbs.db
 
 # Byte-compiled
 *.pyc
+data/farmavida_monitoring.db
